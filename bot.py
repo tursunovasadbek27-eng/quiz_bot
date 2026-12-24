@@ -63,25 +63,38 @@ async def send_next_question(chat_id: int):
         del chat_data[chat_id]
         return
 
-    q = tests[idx]
-    question_text = f"{idx + 1}/{len(tests)}. {q['question']}"
-    options = q["options"][:]
-    correct_text = options[q["correct"]]
+    try:
+        q = tests[idx]
+        question_text = f"{idx + 1}/{len(tests)}. {q['question']}"
+        options = q["options"][:]
 
-    random.shuffle(options)
-    correct_option_id = options.index(correct_text)
+        # correct yoki answer kalitini tekshirish
+        if "correct" in q:
+            correct_val = q["correct"]
+        elif "correct_option_id" in q:
+            correct_val = q["correct_option_id"]
+        else:
+            correct_val = q["answer"]
 
-    await bot.send_poll(
-        chat_id=chat_id,
-        question=question_text[:300],
-        options=[opt[:100] for opt in options],
-        type="quiz",
-        correct_option_id=correct_option_id,
-        is_anonymous=False,
-        reply_markup=next_button(),
-    )
+        if isinstance(correct_val, int):
+            correct_text = options[correct_val]
+        else:
+            correct_text = correct_val
 
-@dp.callback_query(F.data == "next_q")
+        random.shuffle(options)
+        correct_option_id = options.index(correct_text)
+
+        await bot.send_poll(
+            chat_id=chat_id,
+            question=question_text[:300],
+            options=[str(opt)[:100] for opt in options],
+            type="quiz",
+            correct_option_id=correct_option_id,
+            is_anonymous=False,
+            reply_markup=next_button(),
+        )
+    except Exception as e:
+        await bot.send_message(chat_id, f"❌ Xatolik: {e}")
 async def next_question_callback(callback: CallbackQuery):
     chat_id = callback.message.chat.id
     state = chat_data.get(chat_id)
