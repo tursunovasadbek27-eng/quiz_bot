@@ -11,7 +11,7 @@ from aiogram.types import (
     CallbackQuery,
 )
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9200661769:AAFNknSESytD0By6SwvPd-axOKKg6xYREIY")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "SHU_YERGA_BOT_TOKENINGIZNI_QOYING")
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
@@ -66,32 +66,22 @@ async def send_next_question(chat_id: int):
     try:
         q = tests[idx]
         question_text = f"{idx + 1}/{len(tests)}. {q['question']}"
-        if "correct" in q:
-    correct_val = q["correct"]
-elif "correct_option_id" in q:
-    correct_val = q["correct_option_id"]
-elif "answer" in q:
-    correct_val = q["answer"]
-else:
-    await bot.send_message(chat_id, f"❌ tests.json formati noma'lum. Kalitlar: {list(q.keys())}")
-    return
+        options = q["options"][:]
 
-correct_text = options[correct_val] if isinstance(correct_val, int) else correct_val
-
-
-        # correct yoki answer kalitini tekshirish
         if "correct" in q:
             correct_val = q["correct"]
         elif "correct_option_id" in q:
             correct_val = q["correct_option_id"]
-        else:
+        elif "answer" in q:
             correct_val = q["answer"]
-
-        if isinstance(correct_val, int):
-            correct_text = options[correct_val]
         else:
-            correct_text = correct_val
+            await bot.send_message(
+                chat_id,
+                f"❌ tests.json formati noma'lum. Kalitlar: {list(q.keys())}"
+            )
+            return
 
+        correct_text = options[correct_val] if isinstance(correct_val, int) else correct_val
         random.shuffle(options)
         correct_option_id = options.index(correct_text)
 
@@ -106,6 +96,8 @@ correct_text = options[correct_val] if isinstance(correct_val, int) else correct
         )
     except Exception as e:
         await bot.send_message(chat_id, f"❌ Xatolik: {e}")
+
+@dp.callback_query(F.data == "next_q")
 async def next_question_callback(callback: CallbackQuery):
     chat_id = callback.message.chat.id
     state = chat_data.get(chat_id)
