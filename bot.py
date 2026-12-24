@@ -3,100 +3,98 @@ import json
 import os
 import random
 from aiohttp import web
-from aiogram import Bot, Dispatcher, types
-from aiogram.filters import Command
-from aiogram.types import PollAnswer
+from aiogram import Bot, Dispatcher, F, types
+from aiogram.filters import Command, CommandStart
+from aiogram.types import (
+    InlineKeyboardMarkup,
+    InlineKeyboardButton,
+    CallbackQuery,
+)
 
-# Render Environment dan oladi (yoki qo'shtirnoq ichiga o'zing qo'yishing mumkin)
 BOT_TOKEN = os.getenv("BOT_TOKEN", "9200661769:AAFNknSESytD0By6SwvPd-axOKKg6xYREIY")
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
 
-# tests.json faylini o'qish
-with open("tests.json", "r", encoding="utf-8") as f:
-    TESTS = json.load(f)
+def load_tests(filename="tests.json"):
+    with open(filename, "r", encoding="utf-8") as f:
+        return json.load(f)
 
-user_state = {}
+chat_data = {}
 
+def next_button():
+    return InlineKeyboardMarkup(
+        inline_keyboard=[
+            [InlineKeyboardButton(text="➡️ Keyingi savol", callback_data="next_q")]
+        ]
+    )
 
-async def send_question(user_id: int):
-    state = user_state.get(user_id)
+@dp.message(CommandStart())
+@dp.message(Command("test"))
+async def cmd_start(message: types.Message):
+    chat_id = message.chat.id
+    tests = load_tests("tests.json")
+    random.shuffle(tests)
+
+    chat_data[chat_id] = {
+        "tests": tests,
+        "index": 0,
+    }
+
+    await message.answer(
+        f"Test boshlandi! Jami {len(tests)} ta savol.\n"
+        f"Keyingi savolga o‘tish uchun pastdagi tugmani bosing."
+    )
+    await send_next_question(chat_id)
+
+async def send_next_question(chat_id: int):
+    state = chat_data.get(chat_id)
     if not state:
         return
 
-    index = state["index"]
-    if index >= len(state["questions"]):
-        score = state["score"]
-        total = len(state["questions"])
+    idx = state["index"]
+    tests = state["tests"]
+
+    if idx >= len(tests):
         await bot.send_message(
-            user_id,
-            f"🏁 Test yakunlandi!\n\n"
-            f"✅ To‘g‘ri javoblar: {score} / {total}"
+            chat_id,
+            "✅ Barcha test savollari yakunlandi! Qayta boshlash uchun /test yozing."
         )
-        del user_state[user_id]
+        del chat_data[chat_id]
         return
 
-    q = state["questions"][index]
+    q = tests[idx]
+    question_text = f"{idx + 1}/{len(tests)}. {q['question']}"
+    options = q["options"][:]
+    correct_text = options[q["correct"]]
 
-    # Variantlarni har safar tasodifiy aralashtirish
-    correct_text = q["options"][q["correct_option_id"]]
-    shuffled_options = q["options"].copy()
-    random.shuffle(shuffled_options)
-    new_correct_id = shuffled_options.index(correct_text)
+    random.shuffle(options)
+    correct_option_id = options.index(correct_text)
 
-    state["current_correct_id"] = new_correct_id
-
-    msg = await bot.send_poll(
-        chat_id=user_id,
-        question=f"{index + 1}/{len(state['questions'])}. {q['question']}"[:300],
-        options=[opt[:100] for opt in shuffled_options],
+    await bot.send_poll(
+        chat_id=chat_id,
+        question=question_text[:300],
+        options=[opt[:100] for opt in options],
         type="quiz",
-        correct_option_id=new_correct_id,
+        correct_option_id=correct_option_id,
         is_anonymous=False,
+        reply_markup=next_button(),
     )
-    state["last_poll_id"] = msg.poll.id
 
-
-@dp.message(Command("start"))
-async def cmd_start(message: types.Message):
-    user_id = message.from_user.id
-
-    questions_copy = TESTS.copy()
-    random.shuffle(questions_copy)
-
-    user_state[user_id] = {
-        "questions": questions_copy,
-        "index": 0,
-        "score": 0,
-        "last_poll_id": None,
-        "current_correct_id": None,
-    }
-    await message.answer("Salom! Quiz test boshlanmoqda. Omad!")
-    await send_question(user_id)
-
-
-@dp.poll_answer()
-async def handle_poll_answer(poll_answer: PollAnswer):
-    user_id = poll_answer.user.id
-    state = user_state.get(user_id)
-
-    if not state or poll_answer.poll_id != state["last_poll_id"]:
+@dp.callback_query(F.data == "next_q")
+async def next_question_callback(callback: CallbackQuery):
+    chat_id = callback.message.chat.id
+    state = chat_data.get(chat_id)
+    if not state:
+        await callback.answer("Faol test yo‘q. /test yozib boshlang!", show_alert=True)
         return
-
-    chosen_option = poll_answer.option_ids[0] if poll_answer.option_ids else None
-
-    if chosen_option == state["current_correct_id"]:
-        state["score"] += 1
 
     state["index"] += 1
-    await send_question(user_id)
+    await callback.answer()
+    await send_next_question(chat_id)
 
-
-# Render uxlab qolmasligi uchun kichik web-server (ping)
 async def handle_ping(request):
     return web.Response(text="Bot ishlayapti!")
-
 
 async def start_web_server():
     app = web.Application()
@@ -104,17 +102,14 @@ async def start_web_server():
     app.router.add_head("/", handle_ping)
     runner = web.AppRunner(app)
     await runner.setup()
-    port = int(os.environ.get("PORT", 8080))
+    port = int(os.environ.get("PORT", 10000))
     site = web.TCPSite(runner, "0.0.0.0", port)
     await site.start()
-
 
 async def main():
     print("Web server va Quiz bot ishga tushmoqda...")
     await start_web_server()
-    await bot.delete_webhook(drop_pending_updates=True)
     await dp.start_polling(bot)
-
 
 if __name__ == "__main__":
     asyncio.run(main())
