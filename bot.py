@@ -66,7 +66,18 @@ async def send_next_question(chat_id: int):
     try:
         q = tests[idx]
         question_text = f"{idx + 1}/{len(tests)}. {q['question']}"
-        options = q["options"][:]
+        if "correct" in q:
+    correct_val = q["correct"]
+elif "correct_option_id" in q:
+    correct_val = q["correct_option_id"]
+elif "answer" in q:
+    correct_val = q["answer"]
+else:
+    await bot.send_message(chat_id, f"❌ tests.json formati noma'lum. Kalitlar: {list(q.keys())}")
+    return
+
+correct_text = options[correct_val] if isinstance(correct_val, int) else correct_val
+
 
         # correct yoki answer kalitini tekshirish
         if "correct" in q:
