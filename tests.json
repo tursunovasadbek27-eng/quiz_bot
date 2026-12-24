@@ -1,0 +1,1652 @@
+[
+  {
+    "question": "“til, uning tuzilishi, kelib chiqishi, taraqqiyoti va vazifalarini o‘rganuvchi fan” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Fonetik sath", "Tilshunoslik", "Til belgisi", "Til sathi"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tilning barcha sathlarini ilmiy o‘rganadi?",
+    "options": ["Lingvistika", "Tilshunoslik", "Semiotika", "Ferdinand de Sossyur"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Tilshunoslik tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tilning lug‘at tarkibi, so‘zlarning ma’nosi, kelib chiqishi va qo‘llanishini o‘rganuvchi bo‘lim",
+      "til, uning tuzilishi, kelib chiqishi, taraqqiyoti va vazifalarini o‘rganuvchi fan",
+      "til tizimining muayyan tarkibiy qatlami",
+      "so‘zlarning grammatik shakllari, o‘zgarishi va grammatik kategoriyalarini o‘rganuvchi bo‘lim"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“nutq tovushlarining hosil bo‘lishi, eshitilishi va akustik xususiyatlarini o‘rganuvchi bo‘lim” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Fonetik sath", "Fonetika", "Til sathi", "Sintaksis"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tovushlarning artikulyatsiyasi va akustikasini tekshiradi?",
+    "options": ["Grammatik sath", "Fonetika", "Semiotika", "Ferdinand de Sossyur"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Fonetika tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tilni belgilar tizimi sifatida o‘rgangan va til-nutq farqini asoslagan olim",
+      "tilshunoslikning boshqa nomi",
+      "nutq tovushlarining hosil bo‘lishi, eshitilishi va akustik xususiyatlarini o‘rganuvchi bo‘lim",
+      "so‘zlarning grammatik shakllari, o‘zgarishi va grammatik kategoriyalarini o‘rganuvchi bo‘lim"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“tilning fonemalar tizimi va fonemalarning ma’no farqlash vazifasini o‘rganuvchi bo‘lim” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Lingvistika", "Semantika", "Fonetik sath", "Fonologiya"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: qor va kor so‘zlaridagi q/k farqini izohlaydi?",
+    "options": ["Til belgisi", "Morfologiya", "Til sathi", "Fonologiya"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Fonologiya tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "til, uning tuzilishi, kelib chiqishi, taraqqiyoti va vazifalarini o‘rganuvchi fan",
+      "so‘zlarning o‘zgarishi va gapda bog‘lanish qoidalarini qamrab oluvchi qatlam",
+      "so‘z birikmalari va gaplarning tuzilishi hamda so‘zlarning gapdagi bog‘lanishini o‘rganuvchi bo‘lim",
+      "tilning fonemalar tizimi va fonemalarning ma’no farqlash vazifasini o‘rganuvchi bo‘lim"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“so‘zlarning grammatik shakllari, o‘zgarishi va grammatik kategoriyalarini o‘rganuvchi bo‘lim” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Tilshunoslik", "Leksikologiya", "Morfologiya", "Lingvistika"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: son, kelishik va egalik shakllarini tekshiradi?",
+    "options": ["Til belgisi", "Morfologiya", "Fonetika", "Semantika"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Morfologiya tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "til birliklarining ma’nosini o‘rganuvchi soha",
+      "so‘zlarning o‘zgarishi va gapda bog‘lanish qoidalarini qamrab oluvchi qatlam",
+      "tilning fonema-tovush birliklari bilan bog‘liq qatlami",
+      "so‘zlarning grammatik shakllari, o‘zgarishi va grammatik kategoriyalarini o‘rganuvchi bo‘lim"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“so‘z birikmalari va gaplarning tuzilishi hamda so‘zlarning gapdagi bog‘lanishini o‘rganuvchi bo‘lim” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Sintaksis", "Fonetika", "Tilshunoslik", "Semiotika"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: darak, so‘roq va buyruq gaplarni o‘rganadi?",
+    "options": ["Leksik sath", "Sintaksis", "Fonetik sath", "Ferdinand de Sossyur"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Sintaksis tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘zlarning o‘zgarishi va gapda bog‘lanish qoidalarini qamrab oluvchi qatlam",
+      "tilni belgilar tizimi sifatida o‘rgangan va til-nutq farqini asoslagan olim",
+      "til birliklarining ma’nosini o‘rganuvchi soha",
+      "so‘z birikmalari va gaplarning tuzilishi hamda so‘zlarning gapdagi bog‘lanishini o‘rganuvchi bo‘lim"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“til birliklarining ma’nosini o‘rganuvchi soha” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Ferdinand de Sossyur", "Tilshunoslik", "Leksikologiya", "Semantika"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: so‘z va gap ma’nosini tahlil qiladi?",
+    "options": ["Til sathi", "Morfologiya", "Fonologiya", "Semantika"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Semantika tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "leksemalar va ularning ma’nolaridan tashkil topgan qatlam",
+      "tilshunoslikning boshqa nomi",
+      "til birliklarining ma’nosini o‘rganuvchi soha",
+      "til tizimining muayyan tarkibiy qatlami"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“tilning lug‘at tarkibi, so‘zlarning ma’nosi, kelib chiqishi va qo‘llanishini o‘rganuvchi bo‘lim” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Tilshunoslik", "Leksikologiya", "Morfologiya", "Til belgisi"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tilning so‘z boyligini tadqiq qiladi?",
+    "options": ["Leksikologiya", "Leksik sath", "Til sathi", "Semantika"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Leksikologiya tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘zlarning grammatik shakllari, o‘zgarishi va grammatik kategoriyalarini o‘rganuvchi bo‘lim",
+      "nutq tovushlarining hosil bo‘lishi, eshitilishi va akustik xususiyatlarini o‘rganuvchi bo‘lim",
+      "so‘zlarning o‘zgarishi va gapda bog‘lanish qoidalarini qamrab oluvchi qatlam",
+      "tilning lug‘at tarkibi, so‘zlarning ma’nosi, kelib chiqishi va qo‘llanishini o‘rganuvchi bo‘lim"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“tilshunoslikning boshqa nomi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Lingvistika", "Sintaksis", "Til belgisi", "Tilshunoslik"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: til haqidagi ilmiy fan sifatida qo‘llanadi?",
+    "options": ["Lingvistika", "Ferdinand de Sossyur", "Semantika", "Leksikologiya"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Lingvistika tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "til tizimining muayyan tarkibiy qatlami",
+      "nutq tovushlarining hosil bo‘lishi, eshitilishi va akustik xususiyatlarini o‘rganuvchi bo‘lim",
+      "tilshunoslikning boshqa nomi",
+      "tilning fonemalar tizimi va fonemalarning ma’no farqlash vazifasini o‘rganuvchi bo‘lim"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“til tizimining muayyan tarkibiy qatlami” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Sintaksis", "Lingvistika", "Til sathi", "Fonologiya"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: fonetik, leksik va grammatik qatlamlar mavjud?",
+    "options": ["Ferdinand de Sossyur", "Leksikologiya", "Til belgisi", "Til sathi"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Til sathi tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "til, uning tuzilishi, kelib chiqishi, taraqqiyoti va vazifalarini o‘rganuvchi fan",
+      "til tizimining muayyan tarkibiy qatlami",
+      "shakl va mazmun birligidan tashkil topgan shartli belgi",
+      "tilning fonemalar tizimi va fonemalarning ma’no farqlash vazifasini o‘rganuvchi bo‘lim"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“tilning fonema-tovush birliklari bilan bog‘liq qatlami” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Fonologiya", "Fonetik sath", "Leksik sath", "Sintaksis"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tovush tizimini qamrab oladi?",
+    "options": ["Lingvistika", "Til sathi", "Tilshunoslik", "Fonetik sath"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Fonetik sath tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tilning fonema-tovush birliklari bilan bog‘liq qatlami",
+      "so‘zlarning o‘zgarishi va gapda bog‘lanish qoidalarini qamrab oluvchi qatlam",
+      "tilning fonemalar tizimi va fonemalarning ma’no farqlash vazifasini o‘rganuvchi bo‘lim",
+      "tilni belgilar tizimi sifatida o‘rgangan va til-nutq farqini asoslagan olim"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“leksemalar va ularning ma’nolaridan tashkil topgan qatlam” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Fonetik sath", "Fonologiya", "Leksik sath", "Semiotika"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“tilning mavhum modeli, birliklari va birikish qoidalari majmuyi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Og‘zaki nutq", "Kognitiv vazifa", "Lison", "Kommunikativ vazifa"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: bevosita kuzatishda mavjud bo‘lmaydi?",
+    "options": ["Ijtimoiy vazifa", "Langue", "Lison", "Nutqiy shaxs"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Lison tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "nutq sodir bo‘ladigan joy bilan bog‘liq omil",
+      "fikrning grafik belgilar orqali ifodalanishi",
+      "tilning mavhum modeli, birliklari va birikish qoidalari majmuyi",
+      "til orqali axborot almashish va fikr yetkazish vazifasi"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“til birliklarining amalda, muayyan vaziyatda qo‘llanishi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Kognitiv vazifa", "Nutq", "Nutqiy birlik", "Ijtimoiy vazifa"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: individual va o‘zgaruvchan xususiyatga ega?",
+    "options": ["Nutq", "Langue", "Nutqiy makon", "Nutqiy vaziyat"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Nutq tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "til birliklarining amalda, muayyan vaziyatda qo‘llanishi",
+      "nutq sodir bo‘ladigan sharoit va maqsad",
+      "fikrning tovushlar orqali ifodalanishi",
+      "tilning shaxsning milliy yoki ijtimoiy guruhga mansubligini namoyon etishi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“Sossyur ta’limotida ijtimoiy va umumiy til tizimi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Nutqiy zamon", "Nutq", "Nutqiy vaziyat", "Langue"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tilning jamiyatga xos qoidalarini anglatadi?",
+    "options": ["Nutqiy birlik", "Yozma nutq", "Parole", "Langue"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Langue tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "nutq jarayonidagi so‘zlovchi yoki tinglovchi",
+      "Sossyur ta’limotida ijtimoiy va umumiy til tizimi",
+      "nutq sodir bo‘ladigan vaqt bilan bog‘liq omil",
+      "til orqali axborot almashish va fikr yetkazish vazifasi"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“Sossyur ta’limotida tilning individual qo‘llanishi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Nutqiy makon", "Yozma nutq", "Lison", "Parole"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: muayyan shaxsning nutqiy faoliyatini bildiradi?",
+    "options": ["Langue", "Parole", "Nutqiy birlik", "Kognitiv vazifa"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Parole tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "nutqda qo‘llanadigan tovush, qo‘shimcha, so‘z, gap yoki matn",
+      "til birliklarining amalda, muayyan vaziyatda qo‘llanishi",
+      "Sossyur ta’limotida tilning individual qo‘llanishi",
+      "nutq jarayonidagi so‘zlovchi yoki tinglovchi"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“til orqali axborot almashish va fikr yetkazish vazifasi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Kommunikativ vazifa", "Parole", "Lison", "Nutqiy birlik"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tilning asosiy vazifasi hisoblanadi?",
+    "options": ["Kommunikativ vazifa", "Nutqiy makon", "Nutq", "Langue"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Kommunikativ vazifa tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tilning shaxsning milliy yoki ijtimoiy guruhga mansubligini namoyon etishi",
+      "Sossyur ta’limotida tilning individual qo‘llanishi",
+      "til orqali axborot almashish va fikr yetkazish vazifasi",
+      "til birliklarining amalda, muayyan vaziyatda qo‘llanishi"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“tilning tafakkurni shakllantirish va dunyoni anglashga xizmat qilishi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Kommunikativ vazifa", "Langue", "Lison", "Kognitiv vazifa"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: fikrlarni tartibga solishga yordam beradi?",
+    "options": ["Kognitiv vazifa", "Emotsional vazifa", "Nutq", "Nutqiy zamon"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Kognitiv vazifa tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tilning mavhum modeli, birliklari va birikish qoidalari majmuyi",
+      "Sossyur ta’limotida tilning individual qo‘llanishi",
+      "nutq sodir bo‘ladigan vaqt bilan bog‘liq omil",
+      "tilning tafakkurni shakllantirish va dunyoni anglashga xizmat qilishi"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“tilning shaxsning milliy yoki ijtimoiy guruhga mansubligini namoyon etishi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Langue", "Emotsional vazifa", "Ijtimoiy vazifa", "Yozma nutq"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: xalq tarixi va madaniyati bilan bog‘liq?",
+    "options": ["Kommunikativ vazifa", "Kognitiv vazifa", "Ijtimoiy vazifa", "Nutqiy vaziyat"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Ijtimoiy vazifa tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "nutq jarayonidagi so‘zlovchi yoki tinglovchi",
+      "tilning tafakkurni shakllantirish va dunyoni anglashga xizmat qilishi",
+      "nutq sodir bo‘ladigan joy bilan bog‘liq omil",
+      "tilning shaxsning milliy yoki ijtimoiy guruhga mansubligini namoyon etishi"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“til orqali his-tuyg‘ularni ifodalash vazifasi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Yozma nutq", "Nutqiy makon", "Lison", "Emotsional vazifa"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: quvonch va qayg‘uni ifodalashda ko‘rinadi?",
+    "options": ["Emotsional vazifa", "Kommunikativ vazifa", "Nutqiy shaxs", "Parole"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Emotsional vazifa tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "til orqali his-tuyg‘ularni ifodalash vazifasi",
+      "fikrning tovushlar orqali ifodalanishi",
+      "tilning tafakkurni shakllantirish va dunyoni anglashga xizmat qilishi",
+      "tilning mavhum modeli, birliklari va birikish qoidalari majmuyi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“nutqda qo‘llanadigan tovush, qo‘shimcha, so‘z, gap yoki matn” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Nutqiy birlik", "Nutqiy makon", "Langue", "Emotsional vazifa"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: nutqning tarkibiy vositasidir?",
+    "options": ["Lison", "Nutqiy birlik", "Ijtimoiy vazifa", "Og‘zaki nutq"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Nutqiy birlik tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "til orqali his-tuyg‘ularni ifodalash vazifasi",
+      "nutq jarayonidagi so‘zlovchi yoki tinglovchi",
+      "nutqda qo‘llanadigan tovush, qo‘shimcha, so‘z, gap yoki matn",
+      "tilning mavhum modeli, birliklari va birikish qoidalari majmuyi"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“nutq sodir bo‘ladigan sharoit va maqsad” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Nutqiy birlik", "Kommunikativ vazifa", "Nutq", "Nutqiy vaziyat"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: muloqotning kechish sharoitini belgilaydi?",
+    "options": ["Kognitiv vazifa", "Langue", "Nutqiy vaziyat", "Parole"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Nutqiy vaziyat tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "nutqda qo‘llanadigan tovush, qo‘shimcha, so‘z, gap yoki matn",
+      "nutq sodir bo‘ladigan vaqt bilan bog‘liq omil",
+      "nutq jarayonidagi so‘zlovchi yoki tinglovchi",
+      "nutq sodir bo‘ladigan sharoit va maqsad"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“nutq jarayonidagi so‘zlovchi yoki tinglovchi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Kommunikativ vazifa", "Nutqiy shaxs", "Yozma nutq", "Langue"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“tillarni kelib chiqishi va tarixiy qarindoshligiga ko‘ra guruhlash” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Tipologik tasnif", "Turkiy tillar", "Geneologik tasnif", "Til universali"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: umumiy ajdod tilga asoslanadi?",
+    "options": ["Diaxron yondashuv", "Geneologik tasnif", "Maxsus tipologik nazariya", "Flektiv til"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Geneologik tasnif tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "kelib chiqishi umumiy bo‘lgan qarindosh tillar guruhi",
+      "tillarning grammatik qurilishi, so‘z yasalishi va gap tuzilishidagi o‘xshashlik hamda farqlarni o‘rganuvchi yo‘nalish",
+      "tillarni qarindoshligidan qat’i nazar tuzilishi va grammatik xususiyatlariga ko‘ra taqqoslash",
+      "tillarni kelib chiqishi va tarixiy qarindoshligiga ko‘ra guruhlash"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“tillarni qarindoshligidan qat’i nazar tuzilishi va grammatik xususiyatlariga ko‘ra taqqoslash” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Sinxron yondashuv", "Polisintetik til", "Struktur tipologiya", "Tipologik tasnif"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tuzilishdagi umumiylik va farqlarni aniqlaydi?",
+    "options": ["Tipologik tasnif", "Diaxron yondashuv", "Til oilasi", "Turkiy tillar"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tipologik tasnif tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tillarni qarindoshligidan qat’i nazar tuzilishi va grammatik xususiyatlariga ko‘ra taqqoslash",
+      "bir so‘z tarkibida ko‘plab morfemalar birikib, butun gapga teng mazmun ifodalashi mumkin bo‘lgan til",
+      "tarixiy kelib chiqishi va umumiy manbasi bilan bog‘langan tillar",
+      "tilni muayyan bir davrdagi holatida o‘rganish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“kelib chiqishi umumiy bo‘lgan qarindosh tillar guruhi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Til oilasi", "Polisintetik til", "Izolyativ til", "Agglyutinativ til"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: bir ajdod tildan rivojlangan tillarni birlashtiradi?",
+    "options": ["Maxsus tipologik nazariya", "Til oilasi", "Qarindosh tillar", "Tipologik tasnif"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Til oilasi tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "grammatik ma’nolar asosan qo‘shimchalarni ketma-ket qo‘shish orqali ifodalanadigan til",
+      "so‘zlar odatda o‘zgarmas shaklda bo‘lib, grammatik munosabatlar so‘z tartibi va yordamchi vositalar orqali ifodalanadigan til",
+      "kelib chiqishi umumiy bo‘lgan qarindosh tillar guruhi",
+      "tarixiy kelib chiqishi va umumiy manbasi bilan bog‘langan tillar"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“turkiy til oilasiga mansub tillar guruhi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Turkiy tillar", "Til universali", "Agglyutinativ til", "Izolyativ til"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: o‘zbek, qozoq va turk tillari shu guruhga kiradi?",
+    "options": ["Struktur tipologiya", "Qarindosh tillar", "Flektiv til", "Turkiy tillar"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Turkiy tillar tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "turkiy til oilasiga mansub tillar guruhi",
+      "tillarni qarindoshligidan qat’i nazar tuzilishi va grammatik xususiyatlariga ko‘ra taqqoslash",
+      "grammatik ma’nolar o‘zak ichidagi o‘zgarish va affikslar orqali ifodalanishi mumkin bo‘lgan til",
+      "tillarni kelib chiqishi va tarixiy qarindoshligiga ko‘ra guruhlash"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“grammatik ma’nolar asosan qo‘shimchalarni ketma-ket qo‘shish orqali ifodalanadigan til” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Diaxron yondashuv", "Agglyutinativ til", "Struktur tipologiya", "Til oilasi"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: o‘zbek tili bunga misol bo‘ladi?",
+    "options": ["Geneologik tasnif", "Agglyutinativ til", "Izolyativ til", "Polisintetik til"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Agglyutinativ til tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tarixiy kelib chiqishi va umumiy manbasi bilan bog‘langan tillar",
+      "grammatik ma’nolar asosan qo‘shimchalarni ketma-ket qo‘shish orqali ifodalanadigan til",
+      "tilni tarixiy rivojlanish va vaqt davomida o‘zgarish jarayonida o‘rganish",
+      "tillarning grammatik qurilishi, so‘z yasalishi va gap tuzilishidagi o‘xshashlik hamda farqlarni o‘rganuvchi yo‘nalish"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“grammatik ma’nolar o‘zak ichidagi o‘zgarish va affikslar orqali ifodalanishi mumkin bo‘lgan til” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Geneologik tasnif", "Til universali", "Flektiv til", "Struktur tipologiya"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: rus tili flektiv tillarga misol sifatida keltiriladi?",
+    "options": ["Flektiv til", "Izolyativ til", "Umumiy tipologiya", "Til oilasi"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Flektiv til tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "grammatik ma’nolar o‘zak ichidagi o‘zgarish va affikslar orqali ifodalanishi mumkin bo‘lgan til",
+      "bir so‘z tarkibida ko‘plab morfemalar birikib, butun gapga teng mazmun ifodalashi mumkin bo‘lgan til",
+      "tillarni qarindoshligidan qat’i nazar tuzilishi va grammatik xususiyatlariga ko‘ra taqqoslash",
+      "tillarning grammatik qurilishi, so‘z yasalishi va gap tuzilishidagi o‘xshashlik hamda farqlarni o‘rganuvchi yo‘nalish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“so‘zlar odatda o‘zgarmas shaklda bo‘lib, grammatik munosabatlar so‘z tartibi va yordamchi vositalar orqali ifodalanadigan til” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Til oilasi", "Turkiy tillar", "Diaxron yondashuv", "Izolyativ til"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: xitoy tili ko‘pincha shu turga misol qilinadi?",
+    "options": ["Struktur tipologiya", "Til universali", "Izolyativ til", "Sinxron yondashuv"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Izolyativ til tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tilni muayyan bir davrdagi holatida o‘rganish",
+      "bir so‘z tarkibida ko‘plab morfemalar birikib, butun gapga teng mazmun ifodalashi mumkin bo‘lgan til",
+      "so‘zlar odatda o‘zgarmas shaklda bo‘lib, grammatik munosabatlar so‘z tartibi va yordamchi vositalar orqali ifodalanadigan til",
+      "ko‘plab yoki barcha tillarga xos bo‘lgan umumiy xususiyat"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“bir so‘z tarkibida ko‘plab morfemalar birikib, butun gapga teng mazmun ifodalashi mumkin bo‘lgan til” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Maxsus tipologik nazariya", "Polisintetik til", "Agglyutinativ til", "Geneologik tasnif"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: murakkab so‘z shakllari bilan tavsiflanadi?",
+    "options": ["Polisintetik til", "Struktur tipologiya", "Sinxron yondashuv", "Umumiy tipologiya"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Polisintetik til tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "ko‘plab yoki barcha tillarga xos bo‘lgan umumiy xususiyat",
+      "grammatik ma’nolar asosan qo‘shimchalarni ketma-ket qo‘shish orqali ifodalanadigan til",
+      "muayyan til hodisasini turli tillar misolida qiyosiy o‘rganuvchi yo‘nalish",
+      "bir so‘z tarkibida ko‘plab morfemalar birikib, butun gapga teng mazmun ifodalashi mumkin bo‘lgan til"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“tillarni turli mezonlar asosida umumiy tarzda tasniflovchi yo‘nalish” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Tipologik tasnif", "Til oilasi", "Umumiy tipologiya", "Diaxron yondashuv"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tillarning umumiy xususiyatlarini o‘rganadi?",
+    "options": ["Til universali", "Sinxron yondashuv", "Maxsus tipologik nazariya", "Umumiy tipologiya"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Umumiy tipologiya tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "turkiy til oilasiga mansub tillar guruhi",
+      "muayyan til hodisasini turli tillar misolida qiyosiy o‘rganuvchi yo‘nalish",
+      "tillarni turli mezonlar asosida umumiy tarzda tasniflovchi yo‘nalish",
+      "tilni muayyan bir davrdagi holatida o‘rganish"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“tillarning grammatik qurilishi, so‘z yasalishi va gap tuzilishidagi o‘xshashlik hamda farqlarni o‘rganuvchi yo‘nalish” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Struktur tipologiya", "Agglyutinativ til", "Geneologik tasnif", "Sinxron yondashuv"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tilning ichki tuzilishini qiyoslaydi?",
+    "options": ["Til oilasi", "Qarindosh tillar", "Diaxron yondashuv", "Struktur tipologiya"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Struktur tipologiya tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "muayyan til hodisasini turli tillar misolida qiyosiy o‘rganuvchi yo‘nalish",
+      "tillarni kelib chiqishi va tarixiy qarindoshligiga ko‘ra guruhlash",
+      "tilni tarixiy rivojlanish va vaqt davomida o‘zgarish jarayonida o‘rganish",
+      "tillarning grammatik qurilishi, so‘z yasalishi va gap tuzilishidagi o‘xshashlik hamda farqlarni o‘rganuvchi yo‘nalish"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“muayyan til hodisasini turli tillar misolida qiyosiy o‘rganuvchi yo‘nalish” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Tipologik tasnif", "Maxsus tipologik nazariya", "Polisintetik til", "Struktur tipologiya"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tilning alohida bir hodisasiga e’tibor qaratadi?",
+    "options": ["Maxsus tipologik nazariya", "Til universali", "Turkiy tillar", "Qarindosh tillar"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“nutqni grafik belgilar orqali qayd etish va uzatish tizimi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Iyeroglif", "Yozuv", "Sillabik yozuv", "Abjad"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: axborotni makon va zamonda saqlashga xizmat qiladi?",
+    "options": ["Bo‘g‘inli yozuv", "Yozuv", "Orfografiya", "Yozuvning kommunikativ vazifasi"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Yozuv tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "harflar asosan alohida nutq tovushlarini ifodalovchi yozuv tizimi",
+      "arab alifbosiga asoslangan, o‘ngdan chapga yoziladigan yozuv tizimi",
+      "bo‘g‘inlarni alohida belgilar bilan ifodalovchi yozuv",
+      "nutqni grafik belgilar orqali qayd etish va uzatish tizimi"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“harflar asosan alohida nutq tovushlarini ifodalovchi yozuv tizimi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Lotin yozuvi", "Logografik yozuv", "Alifboli yozuv", "Arab yozuvi"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: lotin yozuvi bunga misoldir?",
+    "options": ["Alifboli yozuv", "Grafema", "Sillabik yozuv", "Bo‘g‘inli yozuv"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Alifboli yozuv tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "nutq tovushlarini maxsus belgilar yordamida yozib ko‘rsatish",
+      "harflar asosan alohida nutq tovushlarini ifodalovchi yozuv tizimi",
+      "so‘z yoki morfemani ifodalashi mumkin bo‘lgan grafik belgi",
+      "nutqni grafik belgilar orqali qayd etish va uzatish tizimi"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“asosan undosh tovushlarni ifodalovchi yozuv tizimi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Orfografiya", "Yozuvning kommunikativ vazifasi", "Yozuv", "Abjad"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: arab yozuvi an’anaviy abjad xususiyatlariga ega?",
+    "options": ["Logografik yozuv", "Bo‘g‘inli yozuv", "Abjad", "Arab yozuvi"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Abjad tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "muayyan yozuvdagi harflarning belgilangan tartibdagi majmuyi",
+      "arab alifbosiga asoslangan, o‘ngdan chapga yoziladigan yozuv tizimi",
+      "asosan undosh tovushlarni ifodalovchi yozuv tizimi",
+      "so‘zlarni to‘g‘ri yozish qoidalari tizimi"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“har bir belgi bo‘g‘inni ifodalovchi yozuv tizimi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Sillabik yozuv", "Piktografik yozuv", "Bo‘g‘inli yozuv", "Yozuvning kommunikativ vazifasi"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: belgi ko‘pincha undosh va unli birikmasini anglatadi?",
+    "options": ["Arab yozuvi", "Abjad", "Bo‘g‘inli yozuv", "Orfografiya"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Bo‘g‘inli yozuv tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "lotin alifbosiga asoslangan harfiy yozuv tizimi",
+      "bo‘g‘inlarni alohida belgilar bilan ifodalovchi yozuv",
+      "har bir belgi bo‘g‘inni ifodalovchi yozuv tizimi",
+      "asosan undosh tovushlarni ifodalovchi yozuv tizimi"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“belgi so‘z yoki morfemani ifodalovchi yozuv tizimi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Grafema", "Lotin yozuvi", "Logografik yozuv", "Yozuvning kommunikativ vazifasi"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: xitoy ierogliflari logografik xususiyatga ega?",
+    "options": ["Logografik yozuv", "Bo‘g‘inli yozuv", "Orfografiya", "Yozuv"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Logografik yozuv tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "arab alifbosiga asoslangan, o‘ngdan chapga yoziladigan yozuv tizimi",
+      "so‘zlarni to‘g‘ri yozish qoidalari tizimi",
+      "belgi so‘z yoki morfemani ifodalovchi yozuv tizimi",
+      "yozuv tizimining ma’no farqlash uchun xizmat qiluvchi eng kichik grafik birligi"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“rasm va tasvirlar orqali ma’no ifodalovchi yozuv turi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Alfavit", "Transkripsiya", "Piktografik yozuv", "Lotin yozuvi"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: dastlabki tasviriy belgilar bilan bog‘liq?",
+    "options": ["Logografik yozuv", "Abjad", "Orfografiya", "Piktografik yozuv"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Piktografik yozuv tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "lotin alifbosiga asoslangan harfiy yozuv tizimi",
+      "rasm va tasvirlar orqali ma’no ifodalovchi yozuv turi",
+      "so‘z yoki morfemani ifodalashi mumkin bo‘lgan grafik belgi",
+      "arab alifbosiga asoslangan, o‘ngdan chapga yoziladigan yozuv tizimi"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“lotin alifbosiga asoslangan harfiy yozuv tizimi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Lotin yozuvi", "Bo‘g‘inli yozuv", "Alfavit", "Arab yozuvi"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: o‘zbek tilida qo‘llanadigan yozuvlardan biri?",
+    "options": ["Transkripsiya", "Lotin yozuvi", "Iyeroglif", "Piktografik yozuv"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Lotin yozuvi tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "lotin alifbosiga asoslangan harfiy yozuv tizimi",
+      "axborotni yozma shaklda boshqalarga yetkazish",
+      "so‘z yoki morfemani ifodalashi mumkin bo‘lgan grafik belgi",
+      "rasm va tasvirlar orqali ma’no ifodalovchi yozuv turi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“arab alifbosiga asoslangan, o‘ngdan chapga yoziladigan yozuv tizimi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Abjad", "Alifboli yozuv", "Arab yozuvi", "Yozuvning kommunikativ vazifasi"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: arab tilida qo‘llanadi?",
+    "options": ["Arab yozuvi", "Sillabik yozuv", "Lotin yozuvi", "Bo‘g‘inli yozuv"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Arab yozuvi tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "asosan undosh tovushlarni ifodalovchi yozuv tizimi",
+      "har bir belgi bo‘g‘inni ifodalovchi yozuv tizimi",
+      "lotin alifbosiga asoslangan harfiy yozuv tizimi",
+      "arab alifbosiga asoslangan, o‘ngdan chapga yoziladigan yozuv tizimi"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“so‘z yoki morfemani ifodalashi mumkin bo‘lgan grafik belgi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Iyeroglif", "Abjad", "Bo‘g‘inli yozuv", "Orfografiya"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: xitoy yozuvida keng qo‘llanadi?",
+    "options": ["Piktografik yozuv", "Alifboli yozuv", "Iyeroglif", "Sillabik yozuv"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Iyeroglif tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "muayyan yozuvdagi harflarning belgilangan tartibdagi majmuyi",
+      "nutqni grafik belgilar orqali qayd etish va uzatish tizimi",
+      "so‘zlarni to‘g‘ri yozish qoidalari tizimi",
+      "so‘z yoki morfemani ifodalashi mumkin bo‘lgan grafik belgi"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“yozuv tizimining ma’no farqlash uchun xizmat qiluvchi eng kichik grafik birligi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Grafema", "Sillabik yozuv", "Bo‘g‘inli yozuv", "Logografik yozuv"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: yozuvdagi birlik sifatida fonemaga qiyoslanadi?",
+    "options": ["Abjad", "Grafema", "Piktografik yozuv", "Iyeroglif"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Grafema tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "yozuv tizimining ma’no farqlash uchun xizmat qiluvchi eng kichik grafik birligi",
+      "axborotni yozma shaklda boshqalarga yetkazish",
+      "belgi so‘z yoki morfemani ifodalovchi yozuv tizimi",
+      "asosan undosh tovushlarni ifodalovchi yozuv tizimi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“nutq tovushlarini maxsus belgilar yordamida yozib ko‘rsatish” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Yozuvning kommunikativ vazifasi", "Lotin yozuvi", "Alfavit", "Transkripsiya"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“nutq tovushlarining nutq a’zolari yordamida hosil bo‘lishini o‘rganuvchi bo‘lim” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Amplituda", "Artikulyatsion fonetika", "Akustik fonetika", "Nutq a’zolari"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: til, lab va tovush paychalari faoliyatini tekshiradi?",
+    "options": ["Artikulyatsion fonetika", "Undosh tovush", "Unli tovush", "Fonetik transkripsiya"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Artikulyatsion fonetika tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tovushning akustik tarkibini grafik tarzda ko‘rsatuvchi tasvir",
+      "nutq tovushlarining nutq a’zolari yordamida hosil bo‘lishini o‘rganuvchi bo‘lim",
+      "bir sekunddagi tebranishlar soni",
+      "tovush tebranishining kengligi"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“nutq tovushlarining fizik xususiyatlari va tovush to‘lqinlarini o‘rganuvchi bo‘lim” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Artikulyatsiya usuli", "Artikulyatsion fonetika", "Akustik fonetika", "Amplituda"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: chastota, amplituda va davomiylikni tahlil qiladi?",
+    "options": ["Artikulyatsiya", "Akustik xususiyat", "Akustik fonetika", "Tovush chastotasi"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Akustik fonetika tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "nutq tovushlarining nutq a’zolari yordamida hosil bo‘lishini o‘rganuvchi bo‘lim",
+      "talaffuzida havo oqimi og‘iz bo‘shlig‘ida kuchli to‘siqqa uchramaydigan tovush",
+      "talaffuzida havo oqimi nutq a’zolarida to‘siqqa uchraydigan tovush",
+      "nutq tovushlarining fizik xususiyatlari va tovush to‘lqinlarini o‘rganuvchi bo‘lim"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“nutq tovushlarining tinglovchi tomonidan idrok qilinishini o‘rganuvchi bo‘lim” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Akustik fonetika", "Perseptiv fonetika", "Akustik xususiyat", "Artikulyatsiya usuli"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: eshitish va qabul qilish jarayonini o‘rganadi?",
+    "options": ["Amplituda", "Nutq a’zolari", "Perseptiv fonetika", "Unli tovush"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Perseptiv fonetika tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tovushning akustik tarkibini grafik tarzda ko‘rsatuvchi tasvir",
+      "nutq tovushlarining tinglovchi tomonidan idrok qilinishini o‘rganuvchi bo‘lim",
+      "bir sekunddagi tebranishlar soni",
+      "tovush hosil bo‘lishida ishtirok etadigan fiziologik a’zolar"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“tovush hosil bo‘lishida ishtirok etadigan fiziologik a’zolar” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Unli tovush", "Fonetik hodisa", "Undosh tovush", "Nutq a’zolari"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: til, lab, tish va tanglay shular jumlasidandir?",
+    "options": ["Akustik xususiyat", "Artikulyatsiya usuli", "Nutq a’zolari", "Akustik fonetika"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Nutq a’zolari tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "nutq tovushlarining fizik xususiyatlari va tovush to‘lqinlarini o‘rganuvchi bo‘lim",
+      "nutq tovushlarining talaffuz jarayonidagi o‘zgarishi yoki o‘zaro ta’siri",
+      "nutq tovushlarining nutq a’zolari yordamida hosil bo‘lishini o‘rganuvchi bo‘lim",
+      "tovush hosil bo‘lishida ishtirok etadigan fiziologik a’zolar"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“talaffuzida havo oqimi og‘iz bo‘shlig‘ida kuchli to‘siqqa uchramaydigan tovush” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Akustik xususiyat", "Unli tovush", "Tovush chastotasi", "Artikulyatsion fonetika"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: a, e, i kabi tovushlar?",
+    "options": ["Nutq a’zolari", "Amplituda", "Unli tovush", "Perseptiv fonetika"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Unli tovush tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "bir sekunddagi tebranishlar soni",
+      "nutq tovushlarining nutq a’zolari yordamida hosil bo‘lishini o‘rganuvchi bo‘lim",
+      "undosh tovush hosil bo‘ladigan nutq a’zolari joylashuvi",
+      "talaffuzida havo oqimi og‘iz bo‘shlig‘ida kuchli to‘siqqa uchramaydigan tovush"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“talaffuzida havo oqimi nutq a’zolarida to‘siqqa uchraydigan tovush” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Tovush chastotasi", "Fonetik hodisa", "Artikulyatsion fonetika", "Undosh tovush"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: b, t, k kabi tovushlar?",
+    "options": ["Nutq a’zolari", "Undosh tovush", "Artikulyatsiya o‘rni", "Artikulyatsiya usuli"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Undosh tovush tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tovushning akustik tarkibini grafik tarzda ko‘rsatuvchi tasvir",
+      "nutq tovushlarining talaffuz jarayonidagi o‘zgarishi yoki o‘zaro ta’siri",
+      "talaffuzni maxsus fonetik belgilar bilan qayd etish",
+      "talaffuzida havo oqimi nutq a’zolarida to‘siqqa uchraydigan tovush"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“nutq tovushini hosil qilishda nutq a’zolarining harakati” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Nutq a’zolari", "Artikulyatsion fonetika", "Tovush chastotasi", "Artikulyatsiya"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tovushning talaffuz jarayonini belgilaydi?",
+    "options": ["Artikulyatsiya usuli", "Amplituda", "Artikulyatsiya", "Unli tovush"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Artikulyatsiya tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tovush tebranishining kengligi",
+      "nutq tovushini hosil qilishda nutq a’zolarining harakati",
+      "nutq tovushlarining talaffuz jarayonidagi o‘zgarishi yoki o‘zaro ta’siri",
+      "nutq tovushlarining tinglovchi tomonidan idrok qilinishini o‘rganuvchi bo‘lim"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“tovushning fizik jihatdan o‘lchanadigan belgisi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Akustik fonetika", "Akustik xususiyat", "Spektrogramma", "Artikulyatsion fonetika"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: balandlik, kuch va davomiylik bilan tavsiflanadi?",
+    "options": ["Akustik xususiyat", "Perseptiv fonetika", "Fonetik hodisa", "Fonetik transkripsiya"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Akustik xususiyat tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tovushning fizik jihatdan o‘lchanadigan belgisi",
+      "undosh tovush hosil bo‘ladigan nutq a’zolari joylashuvi",
+      "nutq tovushlarining fizik xususiyatlari va tovush to‘lqinlarini o‘rganuvchi bo‘lim",
+      "tovush hosil bo‘lishida ishtirok etadigan fiziologik a’zolar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“bir sekunddagi tebranishlar soni” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Tovush chastotasi", "Fonetik transkripsiya", "Artikulyatsiya o‘rni", "Undosh tovush"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tovushning baland-past eshitilishiga ta’sir qiladi?",
+    "options": ["Spektrogramma", "Akustik fonetika", "Nutq a’zolari", "Tovush chastotasi"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Tovush chastotasi tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "talaffuzida havo oqimi og‘iz bo‘shlig‘ida kuchli to‘siqqa uchramaydigan tovush",
+      "talaffuzni maxsus fonetik belgilar bilan qayd etish",
+      "tovushning akustik tarkibini grafik tarzda ko‘rsatuvchi tasvir",
+      "bir sekunddagi tebranishlar soni"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“tovush tebranishining kengligi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Akustik fonetika", "Tovush chastotasi", "Amplituda", "Fonetik transkripsiya"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tovush kuchi bilan bog‘liq?",
+    "options": ["Undosh tovush", "Spektrogramma", "Nutq a’zolari", "Amplituda"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Amplituda tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tovushning fizik jihatdan o‘lchanadigan belgisi",
+      "talaffuzni maxsus fonetik belgilar bilan qayd etish",
+      "tovush tebranishining kengligi",
+      "undosh tovush hosil bo‘ladigan nutq a’zolari joylashuvi"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“tovushning akustik tarkibini grafik tarzda ko‘rsatuvchi tasvir” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Perseptiv fonetika", "Undosh tovush", "Spektrogramma", "Artikulyatsiya o‘rni"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: nutq tovushlarini kompyuter yordamida tahlil qilishda ishlatiladi?",
+    "options": ["Spektrogramma", "Fonetik hodisa", "Artikulyatsion fonetika", "Unli tovush"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“tilning eng kichik ma’no farqlovchi birligi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Fonema", "So‘z urg‘usi", "Intonatsiya", "Ton"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: qor va kor so‘zlarini q/k fonemalari farqlaydi?",
+    "options": ["Fonema", "Gap urg‘usi", "Ritm", "Minimal juftlik"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Fonema tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tilning eng kichik ma’no farqlovchi birligi",
+      "tovushning eshitilishdagi yuqori yoki past darajasi",
+      "so‘z tarkibidagi muayyan bo‘g‘inga tushadigan urg‘u",
+      "tovushlardan yuqori sathda namoyon bo‘ladigan prosodik hodisa"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“fonemaning nutqda konkret voqelanishi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Urg‘u", "Tovush", "Fonologik tizim", "Segmental birlik"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: nutqda eshitiladigan real birlikdir?",
+    "options": ["Pauza", "Supersegment birlik", "Tovush", "Ritm"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Tovush tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "nutq oqimidagi qisqa to‘xtalish",
+      "tovushlardan yuqori sathda namoyon bo‘ladigan prosodik hodisa",
+      "fonemaning nutqda konkret voqelanishi",
+      "so‘z yoki nutq bo‘lagidagi bir bo‘g‘inning boshqalariga nisbatan ajratib talaffuz qilinishi"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“faqat bitta fonema bilan farqlanib, ma’nosi boshqa bo‘lgan ikki so‘z” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Fonema", "Minimal juftlik", "Ovoz balandligi", "So‘z urg‘usi"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: qor–kor juftligi bunga misol?",
+    "options": ["Urg‘u", "Supersegment birlik", "Minimal juftlik", "Intonatsiya"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Minimal juftlik tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "nutqning ohangi, baland-pastligi, urg‘usi, tempi va pauzasi bilan bog‘liq murakkab hodisa",
+      "faqat bitta fonema bilan farqlanib, ma’nosi boshqa bo‘lgan ikki so‘z",
+      "gap tarkibidagi muhim so‘z yoki bo‘lakni ajratib ko‘rsatadigan urg‘u",
+      "muayyan til fonemalarining o‘zaro munosabati va qarama-qarshiliklari majmuyi"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“so‘z yoki nutq bo‘lagidagi bir bo‘g‘inning boshqalariga nisbatan ajratib talaffuz qilinishi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Fonologik tizim", "Fonema", "Urg‘u", "Intonatsiya"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: bo‘g‘inlardan birini kuchliroq ajratadi?",
+    "options": ["So‘z urg‘usi", "Urg‘u", "Gap urg‘usi", "Ton"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Urg‘u tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tilning eng kichik ma’no farqlovchi birligi",
+      "so‘z tarkibidagi muayyan bo‘g‘inga tushadigan urg‘u",
+      "so‘z yoki nutq bo‘lagidagi bir bo‘g‘inning boshqalariga nisbatan ajratib talaffuz qilinishi",
+      "muayyan til fonemalarining o‘zaro munosabati va qarama-qarshiliklari majmuyi"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“so‘z tarkibidagi muayyan bo‘g‘inga tushadigan urg‘u” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Urg‘u", "Nutq tempi", "So‘z urg‘usi", "Ovoz balandligi"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: so‘zning talaffuz tuzilishiga ta’sir qiladi?",
+    "options": ["Segmental birlik", "Ton", "Intonatsiya", "So‘z urg‘usi"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "So‘z urg‘usi tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tovushning eshitilishdagi yuqori yoki past darajasi",
+      "nutqning tez yoki sekin sur’atda aytilishi",
+      "nutqning ohangi, baland-pastligi, urg‘usi, tempi va pauzasi bilan bog‘liq murakkab hodisa",
+      "so‘z tarkibidagi muayyan bo‘g‘inga tushadigan urg‘u"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“gap tarkibidagi muhim so‘z yoki bo‘lakni ajratib ko‘rsatadigan urg‘u” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Nutq tempi", "Urg‘u", "Gap urg‘usi", "Tovush"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: gapdagi axborot markazini ta’kidlaydi?",
+    "options": ["So‘z urg‘usi", "Segmental birlik", "Gap urg‘usi", "Supersegment birlik"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Gap urg‘usi tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "tovushlardan yuqori sathda namoyon bo‘ladigan prosodik hodisa",
+      "fonemaning nutqda konkret voqelanishi",
+      "tovushning eshitilishdagi yuqori yoki past darajasi",
+      "gap tarkibidagi muhim so‘z yoki bo‘lakni ajratib ko‘rsatadigan urg‘u"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“bo‘g‘in yoki so‘z ma’nosini farqlashda ovoz balandligining o‘zgarishidan foydalanish” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Ritm", "Ton", "Pauza", "Minimal juftlik"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: xitoy tilida ma’no farqlashga xizmat qiladi?",
+    "options": ["Urg‘u", "Fonema", "Supersegment birlik", "Ton"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Ton tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘z tarkibidagi muayyan bo‘g‘inga tushadigan urg‘u",
+      "tilning eng kichik ma’no farqlovchi birligi",
+      "bo‘g‘in yoki so‘z ma’nosini farqlashda ovoz balandligining o‘zgarishidan foydalanish",
+      "nutqning ohangi, baland-pastligi, urg‘usi, tempi va pauzasi bilan bog‘liq murakkab hodisa"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“nutqning ohangi, baland-pastligi, urg‘usi, tempi va pauzasi bilan bog‘liq murakkab hodisa” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Ton", "Supersegment birlik", "Pauza", "Intonatsiya"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: darak va so‘roq gaplarni farqlashga yordam beradi?",
+    "options": ["Intonatsiya", "Minimal juftlik", "Fonema", "Fonologik tizim"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Intonatsiya tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "nutqning ohangi, baland-pastligi, urg‘usi, tempi va pauzasi bilan bog‘liq murakkab hodisa",
+      "fonemaning nutqda konkret voqelanishi",
+      "nutq oqimida alohida ajratish mumkin bo‘lgan tovush birliklari",
+      "tilning eng kichik ma’no farqlovchi birligi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“nutq oqimida alohida ajratish mumkin bo‘lgan tovush birliklari” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Pauza", "Gap urg‘usi", "Ovoz balandligi", "Segmental birlik"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: unli va undosh tovushlar segmental birliklardir?",
+    "options": ["Ritm", "Fonologik tizim", "Segmental birlik", "Minimal juftlik"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Segmental birlik tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "muayyan til fonemalarining o‘zaro munosabati va qarama-qarshiliklari majmuyi",
+      "gap tarkibidagi muhim so‘z yoki bo‘lakni ajratib ko‘rsatadigan urg‘u",
+      "faqat bitta fonema bilan farqlanib, ma’nosi boshqa bo‘lgan ikki so‘z",
+      "nutq oqimida alohida ajratish mumkin bo‘lgan tovush birliklari"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“tovushlardan yuqori sathda namoyon bo‘ladigan prosodik hodisa” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Tovush", "Supersegment birlik", "Ritm", "Intonatsiya"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: urg‘u, ton va intonatsiya shular jumlasidandir?",
+    "options": ["So‘z urg‘usi", "Supersegment birlik", "Pauza", "Segmental birlik"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Supersegment birlik tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "bo‘g‘in yoki so‘z ma’nosini farqlashda ovoz balandligining o‘zgarishidan foydalanish",
+      "muayyan til fonemalarining o‘zaro munosabati va qarama-qarshiliklari majmuyi",
+      "gap tarkibidagi muhim so‘z yoki bo‘lakni ajratib ko‘rsatadigan urg‘u",
+      "tovushlardan yuqori sathda namoyon bo‘ladigan prosodik hodisa"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“nutq oqimidagi qisqa to‘xtalish” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Pauza", "So‘z urg‘usi", "Gap urg‘usi", "Ritm"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“tilning barcha so‘z va iboralaridan tashkil topgan lug‘at tarkibi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Leksika", "Diaxron leksikologiya", "Konnotativ sema", "Denotativ sema"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: tilning mustaqil sathi hisoblanadi?",
+    "options": ["Sinxron leksikologiya", "Antonim", "Leksika", "Semema"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Leksika tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "nutqda leksemaning grammatik shakllangan konkret ko‘rinishi",
+      "tilning barcha so‘z va iboralaridan tashkil topgan lug‘at tarkibi",
+      "qarama-qarshi ma’noli so‘zlardan biri",
+      "shakli bir xil, ma’nolari o‘zaro bog‘lanmagan so‘zlardan biri"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“til tizimida mavjud bo‘lgan, shakl va mazmun birligiga ega mavhum lug‘aviy birlik” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Semema", "Leksema", "Konnotativ sema", "Denotativ sema"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: kitob, kitoblar, kitobim shakllari bitta leksemaga tegishli?",
+    "options": ["Diaxron leksikologiya", "Leksema", "Sinonim", "Sinxron leksikologiya"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Leksema tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘zlarning tarixiy kelib chiqishi va vaqt davomida o‘zgarishini o‘rganuvchi yo‘nalish",
+      "so‘zga qo‘shimcha hissiy, baholovchi yoki ijtimoiy ma’no beruvchi komponent",
+      "til tizimida mavjud bo‘lgan, shakl va mazmun birligiga ega mavhum lug‘aviy birlik",
+      "turli ijtimoiy guruh va kasb egalari qo‘llaydigan so‘zlarni o‘rganuvchi yo‘nalish"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“nutqda leksemaning grammatik shakllangan konkret ko‘rinishi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Dialektal leksikologiya", "Antonim", "So‘z", "Sinxron leksikologiya"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: kitoblar shakli ko‘plik ma’nosini bildiradi?",
+    "options": ["Sotsial leksikologiya", "Sinonim", "So‘z", "Leksika"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "So‘z tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "leksemaning asosiy, aniq va to‘g‘ri ma’no bo‘lakchasi",
+      "shakli bir xil, ma’nolari o‘zaro bog‘lanmagan so‘zlardan biri",
+      "nutqda leksemaning grammatik shakllangan konkret ko‘rinishi",
+      "so‘zlarning tarixiy kelib chiqishi va vaqt davomida o‘zgarishini o‘rganuvchi yo‘nalish"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“leksemaning ma’nosi yoki ma’no komponentlari yig‘indisi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Sinonim", "Dialektal leksikologiya", "Semema", "Leksema"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: leksemaning mazmun tomonini ifodalaydi?",
+    "options": ["So‘z", "Semema", "Korpus leksikologiyasi", "Omonim"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Semema tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "shakli bir xil, ma’nolari o‘zaro bog‘lanmagan so‘zlardan biri",
+      "leksemaning ma’nosi yoki ma’no komponentlari yig‘indisi",
+      "turli ijtimoiy guruh va kasb egalari qo‘llaydigan so‘zlarni o‘rganuvchi yo‘nalish",
+      "shakli har xil, ma’nosi bir-biriga yaqin bo‘lgan so‘zlardan biri"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“so‘z ma’nosini tashkil etuvchi eng kichik semantik komponent” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Sinonim", "Leksika", "Sema", "Antonim"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: ma’noning tarkibiy bo‘lakchasidir?",
+    "options": ["Sinxron leksikologiya", "Sema", "Diaxron leksikologiya", "Leksema"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Sema tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘z ma’nosini tashkil etuvchi eng kichik semantik komponent",
+      "shakli bir xil, ma’nolari o‘zaro bog‘lanmagan so‘zlardan biri",
+      "til lug‘at tarkibini muayyan bir davrdagi holatida o‘rganuvchi yo‘nalish",
+      "turli ijtimoiy guruh va kasb egalari qo‘llaydigan so‘zlarni o‘rganuvchi yo‘nalish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“leksemaning asosiy, aniq va to‘g‘ri ma’no bo‘lakchasi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Denotativ sema", "Konnotativ sema", "Omonim", "Sinxron leksikologiya"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: qush so‘zidagi uchish xususiyati misol bo‘ladi?",
+    "options": ["Denotativ sema", "Diaxron leksikologiya", "Sema", "Korpus leksikologiyasi"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Denotativ sema tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "leksemaning asosiy, aniq va to‘g‘ri ma’no bo‘lakchasi",
+      "so‘zga qo‘shimcha hissiy, baholovchi yoki ijtimoiy ma’no beruvchi komponent",
+      "qarama-qarshi ma’noli so‘zlardan biri",
+      "nutqda leksemaning grammatik shakllangan konkret ko‘rinishi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“so‘zga qo‘shimcha hissiy, baholovchi yoki ijtimoiy ma’no beruvchi komponent” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Antonim", "Konnotativ sema", "So‘z", "Semema"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: it so‘zining sodiqlik bilan bog‘liq qo‘shimcha ma’nosi?",
+    "options": ["Denotativ sema", "Leksema", "Sotsial leksikologiya", "Konnotativ sema"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Konnotativ sema tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘zga qo‘shimcha hissiy, baholovchi yoki ijtimoiy ma’no beruvchi komponent",
+      "so‘z ma’nosini tashkil etuvchi eng kichik semantik komponent",
+      "shakli bir xil, ma’nolari o‘zaro bog‘lanmagan so‘zlardan biri",
+      "til lug‘at tarkibini muayyan bir davrdagi holatida o‘rganuvchi yo‘nalish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“til lug‘at tarkibini muayyan bir davrdagi holatida o‘rganuvchi yo‘nalish” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Sinxron leksikologiya", "Sema", "Sotsial leksikologiya", "Semema"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: hozirgi til leksikasini tahlil qiladi?",
+    "options": ["Dialektal leksikologiya", "Sinonim", "Leksika", "Sinxron leksikologiya"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Sinxron leksikologiya tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "til lug‘at tarkibini muayyan bir davrdagi holatida o‘rganuvchi yo‘nalish",
+      "qarama-qarshi ma’noli so‘zlardan biri",
+      "shakli bir xil, ma’nolari o‘zaro bog‘lanmagan so‘zlardan biri",
+      "til tizimida mavjud bo‘lgan, shakl va mazmun birligiga ega mavhum lug‘aviy birlik"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“so‘zlarning tarixiy kelib chiqishi va vaqt davomida o‘zgarishini o‘rganuvchi yo‘nalish” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Konnotativ sema", "Sinonim", "Dialektal leksikologiya", "Diaxron leksikologiya"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: so‘zlarning tarixiy taraqqiyotini tekshiradi?",
+    "options": ["Korpus leksikologiyasi", "Diaxron leksikologiya", "Sotsial leksikologiya", "Leksika"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Diaxron leksikologiya tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘zlarning tarixiy kelib chiqishi va vaqt davomida o‘zgarishini o‘rganuvchi yo‘nalish",
+      "til lug‘at tarkibini muayyan bir davrdagi holatida o‘rganuvchi yo‘nalish",
+      "so‘zga qo‘shimcha hissiy, baholovchi yoki ijtimoiy ma’no beruvchi komponent",
+      "nutqda leksemaning grammatik shakllangan konkret ko‘rinishi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“hududiy sheva va lahjalarga xos so‘zlarni o‘rganuvchi yo‘nalish” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Sotsial leksikologiya", "Omonim", "Korpus leksikologiyasi", "Dialektal leksikologiya"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: turli hududlardagi leksik farqlarni tahlil qiladi?",
+    "options": ["Antonim", "Leksema", "Dialektal leksikologiya", "Denotativ sema"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Dialektal leksikologiya tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "turli ijtimoiy guruh va kasb egalari qo‘llaydigan so‘zlarni o‘rganuvchi yo‘nalish",
+      "hududiy sheva va lahjalarga xos so‘zlarni o‘rganuvchi yo‘nalish",
+      "qarama-qarshi ma’noli so‘zlardan biri",
+      "leksemaning asosiy, aniq va to‘g‘ri ma’no bo‘lakchasi"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“turli ijtimoiy guruh va kasb egalari qo‘llaydigan so‘zlarni o‘rganuvchi yo‘nalish” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Sotsial leksikologiya", "Sinonim", "So‘z", "Sema"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“mavjud til birliklari asosida yangi lug‘aviy birlik hosil qilish jarayoni” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Asos", "So‘z yasalishi", "Konversiya", "Qisqartirish"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: yangi so‘z yaratishga xizmat qiladi?",
+    "options": ["So‘z yasalishi", "Clipping", "Akronim", "Blending"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "So‘z yasalishi tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘z asosidan oldin qo‘shiladigan affiks",
+      "mavjud til birliklari asosida yangi lug‘aviy birlik hosil qilish jarayoni",
+      "ikki yoki undan ortiq asosni birlashtirish orqali yangi so‘z hosil qilish",
+      "so‘zning shakli o‘zgarmagan holda boshqa so‘z turkumiga o‘tishi"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“so‘z yasovchi qo‘shimchalarni asosga qo‘shish orqali so‘z hosil qilish usuli” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Affiksatsiya", "Akronim", "Kompozitsiya", "Asos"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: ish + chi = ishchi?",
+    "options": ["Qo‘shma so‘z", "Clipping", "Konversiya", "Affiksatsiya"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Affiksatsiya tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘z asosidan keyin qo‘shiladigan affiks",
+      "so‘zning bir qismini tushirib qoldirish orqali qisqa shakl hosil qilish",
+      "mavjud til birliklari asosida yangi lug‘aviy birlik hosil qilish jarayoni",
+      "so‘z yasovchi qo‘shimchalarni asosga qo‘shish orqali so‘z hosil qilish usuli"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“so‘z asosidan oldin qo‘shiladigan affiks” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Suffiks", "Konversiya", "Asos", "Prefiks"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: ingliz tilidagi unhappy so‘zida un-?",
+    "options": ["Kompozitsiya", "Prefiks", "Clipping", "So‘z yasovchi qo‘shimcha"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Prefiks tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘z birikmasi bosh harflari yoki qismlaridan talaffuz qilinadigan yangi birlik",
+      "so‘z yasalishida qo‘shimcha qo‘shiladigan yoki boshqa asos bilan birikadigan qism",
+      "so‘z asosidan oldin qo‘shiladigan affiks",
+      "so‘z asosidan keyin qo‘shiladigan affiks"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“so‘z asosidan keyin qo‘shiladigan affiks” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Suffiks", "Konversiya", "So‘z yasovchi qo‘shimcha", "Kompozitsiya"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: o‘zbek tilidagi ishchi so‘zida -chi?",
+    "options": ["Clipping", "Asos", "Suffiks", "Yasama so‘z"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Suffiks tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘z yoki so‘z birikmasining qisqartma shakli",
+      "so‘zning shakli o‘zgarmagan holda boshqa so‘z turkumiga o‘tishi",
+      "so‘z asosidan keyin qo‘shiladigan affiks",
+      "mavjud til birliklari asosida yangi lug‘aviy birlik hosil qilish jarayoni"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“ikki yoki undan ortiq asosni birlashtirish orqali yangi so‘z hosil qilish” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Prefiks", "Kompozitsiya", "Qo‘shma so‘z", "Akronim"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: qo‘shma so‘z yasash usuli?",
+    "options": ["Qisqartirish", "Abbreviatura", "Kompozitsiya", "Suffiks"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Kompozitsiya tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘z yoki so‘z birikmasining qisqartirilgan shaklini hosil qilish usuli",
+      "ikki yoki undan ortiq asosni birlashtirish orqali yangi so‘z hosil qilish",
+      "yangi leksema hosil qilish uchun asosga qo‘shiladigan morfema",
+      "so‘z yasash vositalari yordamida hosil qilingan yangi so‘z"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“ikki yoki undan ortiq asosning birikishidan hosil bo‘lgan bitta lug‘aviy birlik” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Asos", "Blending", "Clipping", "Qo‘shma so‘z"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: kitobxona?",
+    "options": ["So‘z yasalishi", "Qo‘shma so‘z", "So‘z yasovchi qo‘shimcha", "Prefiks"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Qo‘shma so‘z tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "ikki yoki undan ortiq asosni birlashtirish orqali yangi so‘z hosil qilish",
+      "so‘z yasovchi qo‘shimchalarni asosga qo‘shish orqali so‘z hosil qilish usuli",
+      "ikki yoki undan ortiq asosning birikishidan hosil bo‘lgan bitta lug‘aviy birlik",
+      "so‘z asosidan keyin qo‘shiladigan affiks"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“so‘zning shakli o‘zgarmagan holda boshqa so‘z turkumiga o‘tishi” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Konversiya", "Akronim", "Blending", "So‘z yasalishi"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: ingliz tilida email (ot) – to email (fe’l)?",
+    "options": ["Yasama so‘z", "Qo‘shma so‘z", "Konversiya", "Clipping"],
+    "correct_option_id": 2
+  },
+  {
+    "question": "Konversiya tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "yangi leksema hosil qilish uchun asosga qo‘shiladigan morfema",
+      "so‘zning bir qismini tushirib qoldirish orqali qisqa shakl hosil qilish",
+      "so‘z yoki so‘z birikmasining qisqartma shakli",
+      "so‘zning shakli o‘zgarmagan holda boshqa so‘z turkumiga o‘tishi"
+    ],
+    "correct_option_id": 3
+  },
+  {
+    "question": "“so‘z yoki so‘z birikmasining qisqartirilgan shaklini hosil qilish usuli” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Qisqartirish", "Kompozitsiya", "Affiksatsiya", "So‘z yasalishi"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: abbreviatsiya bilan bog‘liq?",
+    "options": ["Qisqartirish", "Yasama so‘z", "Qo‘shma so‘z", "Suffiks"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Qisqartirish tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘z yoki so‘z birikmasining qisqartirilgan shaklini hosil qilish usuli",
+      "ikki yoki undan ortiq asosning birikishidan hosil bo‘lgan bitta lug‘aviy birlik",
+      "so‘z birikmasi bosh harflari yoki qismlaridan talaffuz qilinadigan yangi birlik",
+      "mavjud til birliklari asosida yangi lug‘aviy birlik hosil qilish jarayoni"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“so‘zning bir qismini tushirib qoldirish orqali qisqa shakl hosil qilish” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Asos", "Clipping", "Akronim", "Yasama so‘z"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: advertisement so‘zidan ad shakli?",
+    "options": ["Abbreviatura", "Clipping", "Suffiks", "So‘z yasovchi qo‘shimcha"],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Clipping tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "mavjud til birliklari asosida yangi lug‘aviy birlik hosil qilish jarayoni",
+      "so‘zning bir qismini tushirib qoldirish orqali qisqa shakl hosil qilish",
+      "ikki so‘zning qismlarini qo‘shish orqali yangi so‘z yasash",
+      "yangi leksema hosil qilish uchun asosga qo‘shiladigan morfema"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "“ikki so‘zning qismlarini qo‘shish orqali yangi so‘z yasash” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Affiksatsiya", "Kompozitsiya", "So‘z yasalishi", "Blending"],
+    "correct_option_id": 3
+  },
+  {
+    "question": "Quyidagi izoh qaysi tushunchaga mos keladi: breakfast va lunch so‘zlaridan brunch?",
+    "options": ["Blending", "Konversiya", "Prefiks", "Asos"],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Blending tushunchasining eng mos izohi qaysi?",
+    "options": [
+      "so‘zning shakli o‘zgarmagan holda boshqa so‘z turkumiga o‘tishi",
+      "ikki yoki undan ortiq asosni birlashtirish orqali yangi so‘z hosil qilish",
+      "ikki so‘zning qismlarini qo‘shish orqali yangi so‘z yasash",
+      "so‘z yasash vositalari yordamida hosil qilingan yangi so‘z"
+    ],
+    "correct_option_id": 2
+  },
+  {
+    "question": "“so‘z birikmasi bosh harflari yoki qismlaridan talaffuz qilinadigan yangi birlik” ta’rifi qaysi atamaga tegishli?",
+    "options": ["Akronim", "So‘z yasalishi", "Qo‘shma so‘z", "Blending"],
+    "correct_option_id": 0
+  }
+]
