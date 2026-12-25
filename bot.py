@@ -11,16 +11,19 @@ from aiogram.types import (
     CallbackQuery,
 )
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "SHU_YERGA_BOT_TOKENINGIZNI_QOYING")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9200661769:AAFNknSESytD0By6SwvPd-axOKKg6xYREIY")
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
+
 
 def load_tests(filename="tests.json"):
     with open(filename, "r", encoding="utf-8") as f:
         return json.load(f)
 
+
 chat_data = {}
+
 
 def next_button():
     return InlineKeyboardMarkup(
@@ -28,6 +31,7 @@ def next_button():
             [InlineKeyboardButton(text="➡️ Keyingi savol", callback_data="next_q")]
         ]
     )
+
 
 @dp.message(CommandStart())
 @dp.message(Command("test"))
@@ -47,6 +51,7 @@ async def cmd_start(message: types.Message):
     )
     await send_next_question(chat_id)
 
+
 async def send_next_question(chat_id: int):
     state = chat_data.get(chat_id)
     if not state:
@@ -58,7 +63,7 @@ async def send_next_question(chat_id: int):
     if idx >= len(tests):
         await bot.send_message(
             chat_id,
-            "✅ Barcha test savollari yakunlandi! Qayta boshlash uchun /test yozing."
+            "✅ Barcha test savollari yakunlandi! Qayta boshlash uchun /test yozing.",
         )
         del chat_data[chat_id]
         return
@@ -77,7 +82,7 @@ async def send_next_question(chat_id: int):
         else:
             await bot.send_message(
                 chat_id,
-                f"❌ tests.json formati noma'lum. Kalitlar: {list(q.keys())}"
+                f"❌ tests.json formati noma'lum. Kalitlar: {list(q.keys())}",
             )
             return
 
@@ -97,6 +102,7 @@ async def send_next_question(chat_id: int):
     except Exception as e:
         await bot.send_message(chat_id, f"❌ Xatolik: {e}")
 
+
 @dp.callback_query(F.data == "next_q")
 async def next_question_callback(callback: CallbackQuery):
     chat_id = callback.message.chat.id
@@ -109,8 +115,10 @@ async def next_question_callback(callback: CallbackQuery):
     await callback.answer()
     await send_next_question(chat_id)
 
+
 async def handle_ping(request):
     return web.Response(text="Bot ishlayapti!")
+
 
 async def start_web_server():
     app = web.Application()
@@ -121,10 +129,12 @@ async def start_web_server():
     site = web.TCPSite(runner, "0.0.0.0", port)
     await site.start()
 
+
 async def main():
     print("Web server va Quiz bot ishga tushmoqda...")
     await start_web_server()
     await dp.start_polling(bot)
+
 
 if __name__ == "__main__":
     asyncio.run(main())
