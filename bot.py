@@ -9,6 +9,7 @@ from aiogram.types import (
     InlineKeyboardMarkup,
     InlineKeyboardButton,
     CallbackQuery,
+    PollAnswer,
 )
 
 BOT_TOKEN = os.getenv("BOT_TOKEN", "9200661769:AAEw9elPr7YI5yFr64BYFEhhUUbzvQbu-KY")
@@ -23,6 +24,7 @@ def load_tests(filename: str):
 
 
 chat_data = {}
+poll_info = {}  # poll_id -> {"chat_id": int, "correct_option_id": int}
 
 
 def subjects_menu():
@@ -38,9 +40,36 @@ def next_button():
     return InlineKeyboardMarkup(
         inline_keyboard=[
             [InlineKeyboardButton(text="➡️ Keyingi savol", callback_data="next_q")],
+            [InlineKeyboardButton(text="🏁 Natijani ko‘rish / Tugatish", callback_data="finish_quiz")],
             [InlineKeyboardButton(text="🔄 Fanni almashtirish", callback_data="change_subj")],
         ]
     )
+
+
+def format_results(state: dict) -> str:
+    scores = state.get("scores", {})
+    names = state.get("names", {})
+    total_answered = state.get("index", 0) + 1
+    total_questions = len(state.get("tests", []))
+
+    if not scores:
+        return (
+            f"🏁 <b>{state['name']}</b> bo‘yicha test yakunlandi.\n"
+            f"Hali hech kim javob bermagan."
+        )
+
+    sorted_users = sorted(scores.items(), key=lambda x: x[1], reverse=True)
+    medals = ["🥇", "🥈", "🥉"]
+    lines = [
+        f"🏆 <b>{state['name']} — yakuniy natijalar!</b>",
+        f"Berilgan savollar: {min(total_answered, total_questions)}/{total_questions}\n",
+    ]
+    for i, (user_id, score) in enumerate(sorted_users):
+        medal = medals[i] if i < 3 else f"{i + 1}."
+        name = names.get(user_id, "Foydalanuvchi")
+        lines.append(f"{medal} <b>{name}</b> — {score} ta to‘g‘ri")
+
+    return "\n".join(lines)
 
 
 @dp.message(CommandStart())
@@ -86,12 +115,14 @@ async def start_subject_quiz(callback: CallbackQuery):
         "tests": tests,
         "index": 0,
         "name": subj_name,
+        "scores": {},  # user_id -> to'g'ri javoblar soni
+        "names": {},   # user_id -> ism
     }
 
     await callback.answer()
     await callback.message.answer(
         f"✅ <b>{subj_name}</b> boshlandi! Jami {len(tests)} ta savol.\n"
-        f"Keyingi savolga o‘tish uchun pastdagi tugmani bosing.",
+        f"Test oxirida kim nechta to‘g‘ri topgani reytingda chiqadi.",
         parse_mode="HTML",
     )
     await send_next_question(chat_id)
@@ -108,8 +139,7 @@ async def send_next_question(chat_id: int):
     if idx >= len(tests):
         await bot.send_message(
             chat_id,
-            f"✅ <b>{state['name']}</b> bo‘yicha barcha test savollari yakunlandi!\n"
-            f"Yana boshlash uchun /test yozing.",
+            format_results(state) + "\n\nYana boshlash uchun /test yozing.",
             parse_mode="HTML",
             reply_markup=subjects_menu(),
         )
@@ -138,7 +168,7 @@ async def send_next_question(chat_id: int):
         random.shuffle(options)
         correct_option_id = options.index(correct_text)
 
-        await bot.send_poll(
+        poll_msg = await bot.send_poll(
             chat_id=chat_id,
             question=question_text[:300],
             options=[str(opt)[:100] for opt in options],
@@ -147,8 +177,37 @@ async def send_next_question(chat_id: int):
             is_anonymous=False,
             reply_markup=next_button(),
         )
+
+        # Savolning to'g'ri javobini saqlab qo'yamiz
+        poll_info[poll_msg.poll.id] = {
+            "chat_id": chat_id,
+            "correct_option_id": correct_option_id,
+        }
     except Exception as e:
         await bot.send_message(chat_id, f"❌ Xatolik: {e}")
+
+
+@dp.poll_answer()
+async def handle_poll_answer(poll_answer: PollAnswer):
+    info = poll_info.get(poll_answer.poll_id)
+    if not info:
+        return
+
+    chat_id = info["chat_id"]
+    state = chat_data.get(chat_id)
+    if not state:
+        return
+
+    user = poll_answer.user
+    user_id = user.id
+    full_name = user.full_name or user.first_name or "Ishtirokchi"
+
+    state["names"][user_id] = full_name
+    if user_id not in state["scores"]:
+        state["scores"][user_id] = 0
+
+    if poll_answer.option_ids and poll_answer.option_ids[0] == info["correct_option_id"]:
+        state["scores"][user_id] += 1
 
 
 @dp.callback_query(F.data == "next_q")
@@ -162,6 +221,24 @@ async def next_question_callback(callback: CallbackQuery):
     state["index"] += 1
     await callback.answer()
     await send_next_question(chat_id)
+
+
+@dp.callback_query(F.data == "finish_quiz")
+async def finish_quiz_callback(callback: CallbackQuery):
+    chat_id = callback.message.chat.id
+    state = chat_data.get(chat_id)
+    if not state:
+        await callback.answer("Faol test yo‘q.", show_alert=True)
+        return
+
+    await callback.answer()
+    await bot.send_message(
+        chat_id,
+        format_results(state) + "\n\nYana boshlash uchun /test yozing.",
+        parse_mode="HTML",
+        reply_markup=subjects_menu(),
+    )
+    del chat_data[chat_id]
 
 
 async def handle_ping(request):
