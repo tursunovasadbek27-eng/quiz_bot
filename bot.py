@@ -11,13 +11,13 @@ from aiogram.types import (
     CallbackQuery,
 )
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9200661769:AAFNknSESytD0By6SwvPd-axOKKg6xYREIY")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9200661769:AAEw9elPr7YI5yFr64BYFEhhUUbzvQbu-KY")
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
 
 
-def load_tests(filename="tests.json"):
+def load_tests(filename: str):
     with open(filename, "r", encoding="utf-8") as f:
         return json.load(f)
 
@@ -25,10 +25,20 @@ def load_tests(filename="tests.json"):
 chat_data = {}
 
 
+def subjects_menu():
+    return InlineKeyboardMarkup(
+        inline_keyboard=[
+            [InlineKeyboardButton(text="📚 1-fan (tests.json)", callback_data="subj_tests")],
+            [InlineKeyboardButton(text="🏛 O‘zbekiston tarixi", callback_data="subj_tarix")],
+        ]
+    )
+
+
 def next_button():
     return InlineKeyboardMarkup(
         inline_keyboard=[
-            [InlineKeyboardButton(text="➡️ Keyingi savol", callback_data="next_q")]
+            [InlineKeyboardButton(text="➡️ Keyingi savol", callback_data="next_q")],
+            [InlineKeyboardButton(text="🔄 Fanni almashtirish", callback_data="change_subj")],
         ]
     )
 
@@ -36,18 +46,53 @@ def next_button():
 @dp.message(CommandStart())
 @dp.message(Command("test"))
 async def cmd_start(message: types.Message):
-    chat_id = message.chat.id
-    tests = load_tests("tests.json")
-    random.shuffle(tests)
+    await message.answer(
+        "Qaysi fandan test ishlamoqchisiz? Tanlang:",
+        reply_markup=subjects_menu(),
+    )
 
+
+@dp.callback_query(F.data == "change_subj")
+async def change_subject_callback(callback: CallbackQuery):
+    await callback.answer()
+    await callback.message.answer(
+        "Qaysi fandan test ishlamoqchisiz? Tanlang:",
+        reply_markup=subjects_menu(),
+    )
+
+
+@dp.callback_query(F.data.in_(["subj_tests", "subj_tarix"]))
+async def start_subject_quiz(callback: CallbackQuery):
+    chat_id = callback.message.chat.id
+    if callback.data == "subj_tarix":
+        filename = "tarix.json"
+        subj_name = "O‘zbekistonning eng yangi tarixi"
+    else:
+        filename = "tests.json"
+        subj_name = "1-fan"
+
+    try:
+        tests = load_tests(filename)
+    except FileNotFoundError:
+        await callback.answer(f"❌ {filename} fayli topilmadi!", show_alert=True)
+        return
+    except Exception as e:
+        await callback.message.answer(f"❌ {filename} faylini o‘qishda xatolik: {e}")
+        await callback.answer()
+        return
+
+    random.shuffle(tests)
     chat_data[chat_id] = {
         "tests": tests,
         "index": 0,
+        "name": subj_name,
     }
 
-    await message.answer(
-        f"Test boshlandi! Jami {len(tests)} ta savol.\n"
-        f"Keyingi savolga o‘tish uchun pastdagi tugmani bosing."
+    await callback.answer()
+    await callback.message.answer(
+        f"✅ <b>{subj_name}</b> boshlandi! Jami {len(tests)} ta savol.\n"
+        f"Keyingi savolga o‘tish uchun pastdagi tugmani bosing.",
+        parse_mode="HTML",
     )
     await send_next_question(chat_id)
 
@@ -63,7 +108,10 @@ async def send_next_question(chat_id: int):
     if idx >= len(tests):
         await bot.send_message(
             chat_id,
-            "✅ Barcha test savollari yakunlandi! Qayta boshlash uchun /test yozing.",
+            f"✅ <b>{state['name']}</b> bo‘yicha barcha test savollari yakunlandi!\n"
+            f"Yana boshlash uchun /test yozing.",
+            parse_mode="HTML",
+            reply_markup=subjects_menu(),
         )
         del chat_data[chat_id]
         return
@@ -82,7 +130,7 @@ async def send_next_question(chat_id: int):
         else:
             await bot.send_message(
                 chat_id,
-                f"❌ tests.json formati noma'lum. Kalitlar: {list(q.keys())}",
+                f"❌ JSON formati noma'lum. Kalitlar: {list(q.keys())}",
             )
             return
 
