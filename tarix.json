@@ -1,0 +1,942 @@
+[
+  {
+    "question": "O‘zbekistonning eng yangi tarixi fani qaysi davrdan boshlab tarixiy jarayonlarni o‘rganadi?",
+    "options": [
+      "1917-yildan hozirgi davrgacha",
+      "1989-yildan hozirgi davrgacha",
+      "1991-yildan hozirgi davrgacha",
+      "1995-yildan hozirgi davrgacha"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "O‘zbekistonning eng yangi tarixi fanining obyekti nimani anglatadi?",
+    "options": [
+      "Tarixiy voqealarning alohida ishtirokchilarini",
+      "Tadqiqot yo‘naltiriladigan keng tarixiy voqelik va jarayonlar sohasini",
+      "Faqat siyosiy islohotlar tarixini",
+      "Tarixiy manbalarning yaratilish jarayonini"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Tarix fanining obyekti va predmeti o‘rtasidagi asosiy farq qaysi javobda to‘g‘ri berilgan?",
+    "options": [
+      "Obyekt tarixiy manbalarni, predmet esa tarixiy shaxslarni o‘rganadi",
+      "Obyekt keng tarixiy maydonni, predmet esa uning aniq o‘rganiladigan jihatlarini ifodalaydi",
+      "Obyekt va predmet bir xil tushunchalardir",
+      "Obyekt faqat siyosiy, predmet faqat iqtisodiy jarayonlarni o‘rganadi"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Quyidagilardan qaysi biri O‘zbekistonning eng yangi tarixi fanining o‘rganish yo‘nalishlariga kirmaydi?",
+    "options": [
+      "Siyosiy jarayonlar",
+      "Ijtimoiy jarayonlar",
+      "Xalqaro munosabatlar",
+      "Geologik qatlamlarning shakllanishi"
+    ],
+    "correct": 3
+  },
+  {
+    "question": "Fan maqsadining asosiy mazmuni qaysi javobda to‘g‘ri ifodalangan?",
+    "options": [
+      "Talabalarga faqat tarixiy sanalarni yodlatish",
+      "Tarixiy tafakkur va mustaqil tahlilni shakllantirish",
+      "Faqat siyosiy voqealarni o‘rgatish",
+      "Tarixiy shaxslarning tarjimayi holini yodlash"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Tarixiy tafakkur tushunchasining mazmuni nimadan iborat?",
+    "options": [
+      "Tarixiy voqealarni sanalar bo‘yicha yodlash",
+      "Voqealarni faqat tarixiy shaxslar faoliyati orqali baholash",
+      "Voqeani shunchaki bilish emas, balki uni tushuntirishga harakat qilish",
+      "Tarixiy ma’lumotlarni o‘zgartirmasdan takrorlash"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Tarixiy manbani o‘rganishda quyidagi savollardan qaysi biri muhim hisoblanadi?",
+    "options": [
+      "Manbaning hajmi qancha?",
+      "Manbani kim yaratgan va qachon yaratilgan?",
+      "Manbaning muqovasi qanday rangda?",
+      "Manba qaysi kutubxonada saqlanadi?"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Tarixni o‘rganishning obyektivlik tamoyili nimani talab qiladi?",
+    "options": [
+      "Voqealarni bir tomonlama yoritishni",
+      "Voqealarni faqat rasmiy qarashlar asosida baholashni",
+      "Voqealarni dalillar asosida, bir tomonlama yondashuvsiz o‘rganishni",
+      "Tarixiy ma’lumotlarni faqat bitta manbadan olishni"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Tarixiylik tamoyilining asosiy talabi qaysi javobda to‘g‘ri ko‘rsatilgan?",
+    "options": [
+      "Voqeani o‘z davri va sharoitida tushunish",
+      "Voqealarni bugungi mezonlar asosida baholash",
+      "Tarixiy jarayonlarni faqat iqtisodiy jihatdan o‘rganish",
+      "Voqealarni alohida-alohida, o‘zaro bog‘liqsiz tahlil qilish"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "O‘zbekistonning eng yangi tarixini o‘rganishda fanlararo yondashuv nima uchun zarur?",
+    "options": [
+      "Tarixiy voqealarni faqat siyosiy nuqtayi nazardan o‘rganish uchun",
+      "Boshqa fanlar bilan bog‘liq holda tarixiy jarayonlarni kengroq tahlil qilish uchun",
+      "Tarixiy manbalardan foydalanmaslik uchun",
+      "Tarix fanining mustaqilligini cheklash uchun"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Tadqiqotchi 1991–2025-yillarda O‘zbekistonda qishloq xo‘jaligidagi islohotlarni o‘rganmoqda. Ushbu tadqiqotda obyekt va predmet qanday belgilanadi?",
+    "options": [
+      "Obyekt – qishloq xo‘jaligi islohotlari; predmet – O‘zbekiston tarixi",
+      "Obyekt – 1991–2025-yillardagi O‘zbekiston tarixiy jarayonlari; predmet – qishloq xo‘jaligidagi islohotlar",
+      "Obyekt – iqtisodiy nazariya; predmet – siyosiy jarayonlar",
+      "Obyekt – xalqaro munosabatlar; predmet – davlat boshqaruvi"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "O‘zbekistonning eng yangi tarixini o‘rganishda iqtisodiyot, huquq, siyosatshunoslik, sotsiologiya va IT fanlaridan foydalanish qaysi yondashuvning namunasidir?",
+    "options": [
+      "Xronologik yondashuv",
+      "Qiyosiy yondashuv",
+      "Fanlararo yondashuv",
+      "Biografik yondashuv"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Quyidagi holatlardan qaysi biri O‘zbekistonning eng yangi tarixi fanining maqsadi va vazifalarini eng to‘liq ifodalaydi?",
+    "options": [
+      "Talabalar mustaqillik davridagi siyosiy voqealarni sanalar asosida yodlaydi va takrorlaydi",
+      "Talabalar tarixiy manbalarni o‘rganadi, jarayonlarni tahlil qiladi, sabab va oqibatlarni aniqlaydi hamda mustaqil xulosa chiqaradi",
+      "Talabalar faqat iqtisodiy islohotlarni o‘rganib, boshqa jarayonlarni chetda qoldiradi",
+      "Talabalar tarixiy voqealarni faqat darslikdagi tayyor xulosalar asosida baholaydi"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Markaziy Osiyoda ilk davlat uyushmalarining shakllanishi qaysi davrga to‘g‘ri keladi?",
+    "options": [
+      "Miloddan avvalgi IX–VII asrlar",
+      "Miloddan avvalgi V–III asrlar",
+      "Milodiy I–III asrlar",
+      "Milodiy V–VII asrlar"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Quyidagi qaysi manbalarda Markaziy Osiyodagi qadimgi davlatlar haqida ma’lumotlar uchraydi?",
+    "options": [
+      "Boburnoma, Temur tuzuklari, Zafarnoma",
+      "Avesto, Gerodot va Gekatey asarlari",
+      "Devonu lug‘otit turk, Qutadg‘u bilig",
+      "Shohnoma, Xamsa, Mahbub ul-qulub"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Davlatning shakllanishi uchun zarur bo‘lgan asosiy belgilar qaysi javobda to‘g‘ri ko‘rsatilgan?",
+    "options": [
+      "Faqat savdo-sotiq va hunarmandchilik",
+      "Aholi, hudud, hokimiyat va boshqaruv tartibi",
+      "Faqat qo‘shin va harbiy qurollar",
+      "Faqat diniy e’tiqod va urf-odatlar"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Birinchi Uyg‘onish davri qaysi asrlarni qamrab oladi?",
+    "options": [
+      "VI–VIII asrlar",
+      "IX–XII asrlar",
+      "XIII–XIV asrlar",
+      "XIV–XV asrlar"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Ikkinchi Uyg‘onish davri qaysi tarixiy davrga to‘g‘ri keladi?",
+    "options": [
+      "IX–XII asrlar",
+      "XI–XIII asrlar",
+      "XIV–XV asrlar",
+      "XVI–XVII asrlar"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Amir Temur Movarounnahr amiri sifatida qachon hokimiyatni qo‘lga kiritgan?",
+    "options": [
+      "1365-yil 22-may",
+      "1370-yil 11-aprel",
+      "1375-yil 15-iyun",
+      "1380-yil 1-sentabr"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "XVI asrda tashkil topgan o‘zbek xonliklari qaysi javobda to‘g‘ri berilgan?",
+    "options": [
+      "Buxoro, Xiva va Qo‘qon",
+      "Buxoro, Samarqand va Toshkent",
+      "Xiva, Farg‘ona va Termiz",
+      "Qo‘qon, Andijon va Marg‘ilon"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Qo‘qon xonligi qaysi asrda tashkil topgan?",
+    "options": [
+      "XV asrda",
+      "XVI asrda",
+      "XVII asrda",
+      "XVIII asrda"
+    ],
+    "correct": 3
+  },
+  {
+    "question": "Turkiston Muxtoriyatining tashkil topishi tarixiy jihatdan qanday ahamiyatga ega edi?",
+    "options": [
+      "Rossiya imperiyasining mustamlakachilik siyosatini kuchaytirdi",
+      "Mahalliy xalqlarning milliy davlatchilik va o‘zini o‘zi boshqarish intilishlarini ifodaladi",
+      "O‘rta Osiyoda xonliklar tizimini qayta tikladi",
+      "Sovet hokimiyatining iqtisodiy siyosatini amalga oshirdi"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Markaziy Osiyoda Xorazm, Baqtriya va So‘g‘diyona kabi davlat uyushmalarining shakllanishiga qaysi omillar ko‘proq ta’sir ko‘rsatgan?",
+    "options": [
+      "Sug‘orma dehqonchilik, hunarmandchilik, savdo va ijtimoiy munosabatlarning rivojlanishi",
+      "Faqat ko‘chmanchi chorvachilikning rivojlanishi",
+      "Yevropa davlatlarining siyosiy ta’siri",
+      "Rossiya imperiyasining harbiy yurishlari"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Buyuk Ipak yo‘lining Kushonlar davridagi ahamiyati qaysi javobda to‘liqroq ifodalangan?",
+    "options": [
+      "Faqat harbiy yurishlarni amalga oshirishga xizmat qilgan",
+      "Xitoy va Hindiston o‘rtasidagi siyosiy chegarani belgilagan",
+      "Savdo, madaniy aloqalar, diniy qarashlar va iqtisodiy munosabatlar rivojiga xizmat qilgan",
+      "Faqat mahalliy dehqonchilik mahsulotlarini tashish uchun foydalanilgan"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Birinchi va Ikkinchi Uyg‘onish davrlarini bir-biridan ajratib turuvchi asosiy xronologik farq qaysi javobda to‘g‘ri berilgan?",
+    "options": [
+      "Birinchi Uyg‘onish XIV–XV, Ikkinchi Uyg‘onish IX–XII asrlarga to‘g‘ri keladi",
+      "Birinchi Uyg‘onish IX–XII, Ikkinchi Uyg‘onish XIV–XV asrlarga to‘g‘ri keladi",
+      "Har ikkala davr ham XVI–XVII asrlarga to‘g‘ri keladi",
+      "Birinchi Uyg‘onish VI–VIII, Ikkinchi Uyg‘onish XI–XIII asrlarga to‘g‘ri keladi"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Quyidagi tarixiy voqealarning xronologik ketma-ketligi qaysi javobda to‘g‘ri berilgan? 1. Birinchi Uyg‘onish davri; 2. Ikkinchi Uyg‘onish davri; 3. Amir Temurning Movarounnahr amiri bo‘lishi; 4. Qo‘qon xonligining tashkil topishi",
+    "options": [
+      "1–3–2–4",
+      "2–1–3–4",
+      "1–2–3–4",
+      "3–1–2–4"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "XVI–XIX asrning birinchi yarmida O‘rta Osiyoda Buxoro, Xiva va Qo‘qon kabi alohida davlatlarning mavjud bo‘lishi qanday siyosiy jarayonni ifodalaydi?",
+    "options": [
+      "Markazlashgan yagona davlatning shakllanishini",
+      "Hududning siyosiy jihatdan alohida xonliklarga bo‘linishini",
+      "Rossiya imperiyasi tarkibiga to‘liq qo‘shilishini",
+      "Turkiston Muxtoriyatining tashkil etilishini"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Sovetlar hukmronligi davrida O‘zbekistonning markazga qaramligi, avvalo, nimada namoyon bo‘lgan?",
+    "options": [
+      "Mustaqil tashqi siyosat yuritishida",
+      "Davlat boshqaruvida markazning ustuvor ta’sirida",
+      "Mahalliy davlatlarning qayta tiklanishida",
+      "Xonliklarning siyosiy faoliyatida"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Turkiston Muxtoriyatining O‘zbekiston davlatchiligi tarixidagi ahamiyati nimada edi?",
+    "options": [
+      "Rossiya imperiyasi mustamlaka boshqaruvini mustahkamladi",
+      "Sovet hokimiyatining to‘liq o‘rnatilishiga xizmat qildi",
+      "Mahalliy xalqlarning o‘zini o‘zi boshqarish va davlatchilikka intilishini namoyon etdi",
+      "O‘rta Osiyodagi xonliklarni birlashtirdi"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "O‘zbekiston tarixida mustaqillikning fundamental burilish nuqtasi sifatida baholanishiga asosiy sabab nima?",
+    "options": [
+      "Mustamlakachilik boshqaruvining kuchayishi",
+      "Sovet markazlashgan boshqaruvining davom etishi",
+      "Xonliklar o‘rtasidagi siyosiy raqobatning kuchayishi",
+      "O‘zbekistonning mustaqil davlat sifatida taraqqiyot yo‘liga o‘tishi"
+    ],
+    "correct": 3
+  },
+  {
+    "question": "M. S. Gorbachev qayta qurish haqidagi taklifni KPSS MK ning qaysi plenumida kiritdi?",
+    "options": [
+      "1984-yil noyabr",
+      "1985-yil aprel",
+      "1986-yil fevral",
+      "1987-yil yanvar"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Qayta qurishning 1-bosqichi qaysi yillarni o'z ichiga oladi va unda tadbirlar qanday asosda olib borildi?",
+    "options": [
+      "1985–1987-yillar, buyruqbozlik asosida",
+      "1987–1990-yillar, buyruqbozlik asosida",
+      "1985–1987-yillar, demokratik asosda",
+      "1983–1985-yillar, bozor munosabatlari asosida"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Qayta qurishning 2-bosqichida (1987–1990) asosiy maqsad qanday e'lon qilindi?",
+    "options": [
+      "Iqtisodiyotni to'liq xususiylashtirish",
+      "Ilmiy-texnika yutuqlarini ishlab chiqarishga jalb etish",
+      "Sovet jamiyatini to'liq demokratlashtirish",
+      "Ittifoqdosh respublikalarga mustaqillik berish"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "1983-yil sentyabrda SSSR Bosh prokurori A. Rekunkov topshirig'iga ko'ra tuzilgan tergov guruhi necha kishidan iborat edi va uni kim boshqardi?",
+    "options": [
+      "100 kishi, T. Gdlyan",
+      "200 kishi, T. Gdlyan",
+      "200 kishi, A. Rekunkov",
+      "800 kishi, N. Ivanov"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "1989-yil ikkinchi yarmidan boshlangan o'zgarishlar sharoitida \"paxta ishi\" bo'yicha nohaq qamalgan fuqarolarning haq-huquqini tiklash masalasini Bosh prokuror oldiga kim qo'ydi?",
+    "options": [
+      "M. S. Gorbachev",
+      "T. Gdlyan",
+      "Islom Karimov",
+      "A. Rekunkov"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "O'zbekiston SSR Prezidenti lavozimini ta'sis etish to'g'risidagi Qonun qachon qabul qilindi?",
+    "options": [
+      "1989-yil 12-sentyabr",
+      "1990-yil 23-mart",
+      "1990-yil 20-iyun",
+      "1991-yil 31-avgust"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "O'zbekiston SSR Oliy Sovetining ikkinchi sessiyasida Mustaqillik deklaratsiyasi qachon qabul qilindi?",
+    "options": [
+      "1990-yil 24-martda",
+      "1990-yil 20-iyunda",
+      "1991-yil 20-avgustda",
+      "1991-yil 31-avgustda"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "1991-yil avgust voqealarida fitnachilar qaysi sanada mag'lubiyatga uchradi, GKChP a'zolari esa qaysi sanada qamoqqa olindi?",
+    "options": [
+      "20-avgustda; 21-avgustda",
+      "21-avgustda; 22-avgustda",
+      "22-avgustda; 31-avgustda",
+      "18-avgustda; 21-avgustda"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Qayta qurish yillarida O'zbekistonda xalq orasida loqaydlik, ishonchsizlik va norozilik kuchayishining asosiy sababi nima edi?",
+    "options": [
+      "Milliy urf-odatlar, an'analar va qadriyatlar toptalgani",
+      "Sanoat ishlab chiqarishining haddan tashqari o'sib ketgani",
+      "Xorijiy investitsiyalarning ko'payishi",
+      "Aholi turmush darajasining keskin oshishi"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Markaz O'zbekistonda \"O'zbek ishi\", \"paxta ishi\" kabi uydirmalarni qanday maqsadda o'ylab topdi?",
+    "options": [
+      "Paxta yetishtirishni ko'paytirish uchun",
+      "Respublikada fan va madaniyatni rivojlantirish uchun",
+      "Respublikaga iqtisodiy yordam ko'rsatish uchun",
+      "O'z ta'sirini kuchaytirish uchun"
+    ],
+    "correct": 3
+  },
+  {
+    "question": "Qayta qurishning 1-bosqichi nima sababdan mag'lubiyatga uchragan deb baholanadi?",
+    "options": [
+      "1985-yilda iqtisodiy ko'rsatkichlar keskin yomonlashgani uchun",
+      "1986-yildan iqtisodiy ahvol yomonlashib, 1987-yil yanvaridan ishlab chiqarish sur'atlari keskin pasaygani uchun",
+      "1987-yil yanvaridan ishlab chiqarish sur'atlari keskin oshib ketgani uchun",
+      "Respublikalar mustaqillik e'lon qilgani uchun"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "I. A. Karimov O'zbekiston SSRning 1-Prezidenti etib qaysi organ tomonidan, qaysi sessiyada saylandi?",
+    "options": [
+      "12 chaqiriq Oliy Sovetning 1-sessiyasida, 1990-yil 24-martda",
+      "12 chaqiriq Oliy Sovetning 2-sessiyasida, 1990-yil 20-iyunda",
+      "KP MQ plenumida, 1989-yil 12-sentyabrda",
+      "Xalq deputatlari qurultoyida, 1991-yil 21-avgustda"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Mustaqillik deklaratsiyasi matnida quyidagi asoslardan qaysi biri ko'rsatilmagan?",
+    "options": [
+      "Xalqaro huquq qoidalari",
+      "Umumbashariy qadriyatlar",
+      "Sinfiy kurash va proletariat diktaturasi tamoyillari",
+      "Demokratiya prinsiplari"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "1991-yil 20-avgustda O'zbekiston SSR Oliy Kengashi Rayosati va Prezident huzuridagi Vazirlar Mahkamasining qo'shma Majlisida qanday bayonot qabul qilindi?",
+    "options": [
+      "SSSR tarkibida qolish haqida",
+      "Markaz farmoyishlariga so'zsiz bo'ysunish haqida",
+      "O'zbekistonning mustaqillikka erishish yo'li o'zgarmasligi haqida",
+      "Favqulodda holat joriy etilishini qo'llab-quvvatlash haqida"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Quyidagilardan qaysi biri O'zbekistonda og'ir ahvol vujudga kelishining sabablari qatoriga kirmaydi?",
+    "options": [
+      "Iqtisodiyotga rahbarlikda ma'muriy-buyruqbozlik usullariga zo'r berilgani",
+      "Respublikaning sobiq Markazdagi vazirliklar uchun xom ashyo manbai sifatida qaralgani",
+      "Mahalliy ijtimoiy-iqtisodiy xususiyatlarga yetarlicha baho berilmagani",
+      "Respublikada mustaqil iqtisodiy siyosat yuritilgani"
+    ],
+    "correct": 3
+  },
+  {
+    "question": "Farg'ona fojeasidan keyin O'zbekistonda milliy o'zlikni anglash kuchayib, qaysi talablar dolzarb masala sifatida ko'tarildi?",
+    "options": [
+      "Rus tiliga davlat tili maqomini berish va paxta yakkahokimligini kuchaytirish",
+      "O'zbek tiliga davlat tili maqomini berish, paxta yakkahokimligini tugatish va ekologik holatni sog'lomlashtirish",
+      "SSSRdan zudlik bilan chiqish va chegaralarni yopish",
+      "Markaziy rejali iqtisodiyotni to'liq tiklash"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "O'zbekiston Respublikasining davlat mustaqilligi qachon e'lon qilindi?",
+    "options": [
+      "1990-yil 20-iyun",
+      "1991-yil 18-avgust",
+      "1991-yil 31-avgust",
+      "1991-yil 1-sentyabr"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "O'zbekiston Respublikasining davlat mustaqilligini Oliy Kengash sessiyasi minbaridan kim e'lon qildi?",
+    "options": [
+      "Sh. Yo'ldoshev",
+      "I. A. Karimov",
+      "Sh. Mirziyoyev",
+      "M. S. Gorbachev"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "1991-yil 31-avgustda Oliy Kengash qanday hujjatni e'lon qildi?",
+    "options": [
+      "\"Mustaqillik deklaratsiyasi\"ni",
+      "\"O'zbekiston Respublikasining davlat mustaqilligi to'g'risidagi bayonoti\"ni",
+      "Yangi Konstitutsiyani",
+      "\"Prezident saylovi to'g'risidagi qonun\"ni"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Mustaqillik bayonotida 1-sentyabr qanday kun deb e'lon qilindi?",
+    "options": [
+      "Konstitutsiya kuni",
+      "Bayroq kuni",
+      "O'zbekiston Respublikasining mustaqillik kuni",
+      "Til kuni"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Prezident so'zi lotincha qaysi so'zlardan olingan va o'zbekcha qanday ma'noni anglatadi?",
+    "options": [
+      "\"pre\" (avval) va \"sedere\" (o'tirmoq) – \"oldinda o'tirgan\"",
+      "\"pro\" (uchun) va \"sedere\" (o'tirmoq) – \"o'rnida o'tirgan\"",
+      "\"pre\" (avval) va \"stare\" (turmoq) – \"oldinda turgan\"",
+      "\"presidium\" – \"boshqaruvchi\""
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Prezidentlik boshqaruv shakli ilk bor qaysi davlatda va qachon vujudga kelgan?",
+    "options": [
+      "Angliyada, 1215-yil",
+      "AQShda, 1787-yil",
+      "Fransiyada, 1789-yil",
+      "Rossiyada, 1917-yil"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "O'zbekiston tarixida birinchi marta prezidentlik lavozimi qachon ta'sis etildi?",
+    "options": [
+      "1990-yil 24-mart",
+      "1991-yil 31-avgust",
+      "1991-yil 29-dekabr",
+      "1992-yil 8-dekabr"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "I. A. Karimov alternativ asosda o'tkazilgan umumxalq saylovida O'zbekiston Respublikasining Prezidenti etib qachon saylandi?",
+    "options": [
+      "1990-yil 24-martda",
+      "1991-yil 1-sentyabrda",
+      "1991-yil 29-dekabrda",
+      "1995-yil 26-mayda"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "O'zbekiston Respublikasi Konstitutsiyasining 11-moddasiga ko'ra, davlat hokimiyati tizimi qanday tamoyilga asoslanadi?",
+    "options": [
+      "Hokimiyatning yagona markazga bo'ysunishi tamoyiliga",
+      "Hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo'linishi tamoyiliga",
+      "Faqat parlament ustuvorligi tamoyiliga",
+      "Prezident hokimiyatining mutlaqligi tamoyiliga"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Parlament so'zi qaysi tildagi qanday so'zdan kelib chiqqan?",
+    "options": [
+      "Lotincha \"parlare\" – o'qimoq",
+      "Inglizcha \"parley\" – kelishmoq",
+      "Fransuzcha \"parler\" – gapirmoq",
+      "Nemischa \"parlament\" – kengash"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Mustaqillik e'lon qilingan paytda O'zbekistonda faoliyat ko'rsatgan, 1990-yil fevralda saylangan qonun chiqaruvchi hokimiyat organi qanday nomlangan va necha deputatdan iborat edi?",
+    "options": [
+      "Oliy Majlis, 250 deputat",
+      "Oliy Kengash, 150 deputat",
+      "Oliy Kengash, 250 deputat",
+      "Qonunchilik palatasi, 120 deputat"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "1995–2004-yillarda O'zbekistonda qanday parlament faoliyat yuritdi?",
+    "options": [
+      "150 deputatdan iborat Oliy Kengash",
+      "250 deputatdan iborat bir palatali Oliy Majlis",
+      "Qonunchilik palatasi va Senatdan iborat ikki palatali Oliy Majlis",
+      "100 deputatdan iborat Senat"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "O'zbekiston Oliy Majlisi qaysi yildan boshlab ikki palatadan – Qonunchilik palatasi va Senatdan iborat tarzda ish boshladi?",
+    "options": [
+      "1995-yildan",
+      "2000-yildan",
+      "2005-yildan",
+      "2023-yildan"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Qonunchilik palatasi deputati bo'lish uchun nomzod saylov kuni necha yoshga to'lgan va necha yil O'zbekiston hududida muqim yashagan bo'lishi kerak?",
+    "options": [
+      "21 yosh, 5 yil",
+      "25 yosh, 5 yil",
+      "25 yosh, 10 yil",
+      "30 yosh, 10 yil"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Qonunchilik palatasi deputati qancha muddatga saylanadi?",
+    "options": [
+      "4 yil",
+      "5 yil",
+      "6 yil",
+      "7 yil"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Qonunchilik palatasi deputati o'z vakolatlari davrida quyidagilardan qaysi biri bilan shug'ullanishi mumkin?",
+    "options": [
+      "Tadbirkorlik faoliyati bilan",
+      "Haq to'lanadigan boshqa lavozimda ishlash bilan",
+      "Ilmiy va pedagogik faoliyat bilan",
+      "Savdo faoliyati bilan"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Deputat yoki senator vakolatlari tugagan kundan e'tiboran o'ziga berilgan xizmat turar joyini necha kun ichida bo'shatib berishi shart?",
+    "options": [
+      "5 kun",
+      "10 kun",
+      "15 kun",
+      "30 kun"
+    ],
+    "correct": 3
+  },
+  {
+    "question": "Oliy Majlis (2024–2029) tarkibida jami nechta a'zo bor va uning palatalari qanday tarkibda?",
+    "options": [
+      "250 kishi: 150 deputat va 100 senator",
+      "215 kishi: 150 deputat va 65 senator",
+      "215 kishi: 100 deputat va 115 senator",
+      "200 kishi: 150 deputat va 50 senator"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "2024–2029-yillardagi Senat tarkibida Prezident tomonidan tayinlanadigan el-yurtda obro'-e'tibor qozongan shaxslar soni nechta?",
+    "options": [
+      "6 nafar",
+      "9 nafar",
+      "16 nafar",
+      "56 nafar"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "2024-yil 27-oktabrdagi saylov natijalariga ko'ra, Qonunchilik palatasida eng ko'p o'rinni qaysi partiya egalladi?",
+    "options": [
+      "O'zMTDP",
+      "O'zLiDeP",
+      "XDP",
+      "\"Adolat\" SDP"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Quyidagilardan qaysi biri siyosiy partiyalarga a'zo bo'la olmaydi?",
+    "options": [
+      "O'qituvchilar",
+      "Tadbirkorlar",
+      "Sudyalar",
+      "Nogironligi bo'lgan shaxslar"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Oliy Majlis Senati raisi (2019-yildan) kim?",
+    "options": [
+      "Sodiq Safoyev",
+      "Tanzila Norboyeva",
+      "Zulayxo Maxkamova",
+      "Robaxon Mahmudova"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "O'zbekistonda Bosh vazir lavozimi qachon ta'sis etilgan?",
+    "options": [
+      "1990-yil 15-noyabrda",
+      "1992-yil 4-yanvarda",
+      "1991-yil 31-avgustda",
+      "1995-yilda"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "O'zbekistonda Shavkat Mirziyoyev qaysi yillarda Bosh vazir lavozimida faoliyat yuritgan?",
+    "options": [
+      "1995–2015-yillar",
+      "2003–2016-yillar",
+      "2005-2017-yillar",
+      "2000-2015-yillar"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "2003-yildan boshlab Bosh vazir nomzodi qanday tartibda tasdiqlanadi?",
+    "options": [
+      "Faqat Prezident tomonidan to'g'ridan-to'g'ri tayinlanadi",
+      "Prezident taqdimiga binoan avval Qonunchilik palatasida, so'ngra Senatda ko'rib chiqilib tasdiqlanadi",
+      "Faqat Senat tomonidan tasdiqlanadi",
+      "Umumxalq saylovida saylanadi"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "1991-yil tuzilgan partiya qaysi javobda to‘g‘ri berilgan?",
+    "options": [
+      "O'zMTDP",
+      "O'zLiDeP",
+      "XDP",
+      "\"Adolat\" SDP"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "1995-yil tuzilgan partiya qaysi javobda to‘g‘ri berilgan?",
+    "options": [
+      "O'zMTDP",
+      "O'zLiDeP",
+      "XDP",
+      "\"Adolat\" SDP"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "2003-yil tuzilgan partiya qaysi javobda to‘g‘ri berilgan?",
+    "options": [
+      "O'zMTDP",
+      "O'zLiDeP",
+      "XDP",
+      "\"Adolat\" SDP"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "2019-yil tuzilgan partiya qaysi javobda to‘g‘ri berilgan?",
+    "options": [
+      "Ekologik partiya",
+      "O'zLiDeP",
+      "XDP",
+      "\"Adolat\" SDP"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Xalq demokratik partiyasi qachon tuzilgan?",
+    "options": [
+      "2019-yil",
+      "1995-yil",
+      "1991-yil",
+      "2003-yil"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "O‘zbekiston liberal demokratik partiyasi qachon tuzilgan?",
+    "options": [
+      "2019-yil",
+      "1995-yil",
+      "1991-yil",
+      "2003-yil"
+    ],
+    "correct": 3
+  },
+  {
+    "question": "Adolat sotsial demokratik partiyasi qachon tuzilgan?",
+    "options": [
+      "2019-yil",
+      "1995-yil",
+      "1991-yil",
+      "2003-yil"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "O‘zbekiston liberal demokratik partiyasining rahbari qaysi javobda to‘g‘ri berilgan?",
+    "options": [
+      "Aktam Xaitov",
+      "Ulug‘bek Inoyatov",
+      "Abdushukur Xamzayev",
+      "Alisher Qodirov"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "O‘zbekiston ekologiya partiyasining rahbari qaysi javobda to‘g‘ri berilgan?",
+    "options": [
+      "Aktam Xaitov",
+      "Ulug‘bek Inoyatov",
+      "Abdushukur Xamzayev",
+      "Alisher Qodirov"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "O‘zbekiston xalq demokratik partiyasining rahbari qaysi javobda to‘g‘ri berilgan?",
+    "options": [
+      "Aktam Xaitov",
+      "Ulug‘bek Inoyatov",
+      "Abdushukur Xamzayev",
+      "Alisher Qodirov"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "O‘zbekiston milliy tiklanish demokratik partiyasining rahbari qaysi javobda to‘g‘ri berilgan?",
+    "options": [
+      "Aktam Xaitov",
+      "Ulug‘bek Inoyatov",
+      "Abdushukur Xamzayev",
+      "Alisher Qodirov"
+    ],
+    "correct": 3
+  },
+  {
+    "question": "Yangi tahrirdagi Konstitutsiya tuzilishi qanday?",
+    "options": [
+      "5 bo‘lim, 20 bob, 100 modda",
+      "6 bo‘lim, 26 bob, 128 modda",
+      "7 bo‘lim, 30 bob, 170 modda",
+      "6 bo‘lim, 27 bob, 155 modda"
+    ],
+    "correct": 3
+  },
+  {
+    "question": "O‘zbekistonda ijro etuvchi hokimiyatni amalga oshiruvchi oliy organ qaysi?",
+    "options": [
+      "Vazirlar Mahkamasi",
+      "Oliy Majlis Senati",
+      "Konstitutsiyaviy sud",
+      "Hisob palatasi"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "“Milliy tiklanish” demokratik partiyasining asosiy g‘oyaviy yo‘nalishi nima?",
+    "options": [
+      "Ekologik muhitni himoya qilish",
+      "Faqat tadbirkorlarni himoya qilish",
+      "Milliy qadriyatlarni tiklash va rivojlantirish",
+      "Faqat ijtimoiy himoyaga muhtojlarni qo‘llab-quvvatlash"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "“O‘zDAEWOO avto” qo‘shma korxonasi qaysi shaharda qurilgan?",
+    "options": [
+      "Samarqand shahrida",
+      "Toshkent shahrida",
+      "Andijon viloyatining Asaka shahrida",
+      "Farg‘ona shahrida"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Yangi tahrirdagi Konstitutsiya bo‘yicha referendum qachon o‘tkazilgan?",
+    "options": [
+      "2023-yil 1-sentabrda",
+      "2022-yil 8-dekabrda",
+      "2023-yil 30-aprelda",
+      "2021-yil 24-oktabrda"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Oliy Majlis nechta palatadan iborat?",
+    "options": [
+      "Ikki palatadan",
+      "Uch palatadan",
+      "Bir palatadan",
+      "To‘rt palatadan"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Tadbirkorlar va ishbilarmonlar manfaatlarini ifoda etuvchi siyosiy partiya qaysi?",
+    "options": [
+      "O‘zbekiston Xalq demokratik partiyasi",
+      "O‘zbekiston Liberal-demokratik partiyasi (O‘zLiDeP)",
+      "“Adolat” sotsial-demokratik partiyasi",
+      "O‘zbekiston Ekologik partiyasi"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "“Muloqot” jurnali qaysi partiyaning matbuot organi hisoblanadi?",
+    "options": [
+      "“Adolat” sotsial-demokratik partiyasi",
+      "O‘zbekiston Xalq demokratik partiyasi",
+      "“Milliy tiklanish” demokratik partiyasi",
+      "O‘zbekiston Liberal-demokratik partiyasi"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Toshkent metropoliteni qachon foydalanishga topshirilgan?",
+    "options": [
+      "1980-yil 1-sentabrda",
+      "1973-yil 6-noyabrda",
+      "1977-yil 6-noyabrda",
+      "2001-yil 26-oktabrda"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Toshkent–Samarqand yo‘nalishidagi birinchi tezyurar elektropoyezd qanday nomlangan?",
+    "options": [
+      "“Turkiston”",
+      "“Afrosiyob”",
+      "“Sharq”",
+      "“Registon”"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "“O‘zDAEWOO avto” qo‘shma korxonasini qurish to‘g‘risidagi shartnoma qachon imzolangan?",
+    "options": [
+      "1996-yil martda",
+      "1992-yil avgustda",
+      "1991-yil noyabrda",
+      "1993-yilda"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Angren–Pop liniyasi qaysi vodiyni O‘zbekistonning boshqa hududlari bilan bog‘laydi?",
+    "options": [
+      "Surxon vodiysini",
+      "Farg‘ona vodiysini",
+      "Chirchiq vodiysini",
+      "Zarafshon vodiysini"
+    ],
+    "correct": 1
+  }
+]
